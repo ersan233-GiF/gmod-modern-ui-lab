@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>zz_ui_bench</title>
+<style>
+:root{
+  --bg:#0b0d10;
+  --panel:#12151a;
+  --line:rgba(255,255,255,.08);
+  --ink:#e6e9ef;
+  --muted:#9aa3b2;
+  --accent:#7c9cff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;font-size:12px}
+#root{position:absolute;left:0;top:0;right:0;bottom:0;overflow:hidden}
+#hud{position:absolute;right:8px;top:8px;padding:4px 6px;background:rgba(0,0,0,.55);color:#9ab;font:11px/1.4 Consolas,monospace;z-index:9999;display:none;white-space:pre}
+.grid{display:grid;grid-template-columns:repeat(40,1fr);gap:4px;padding:6px}
+.cell{height:16px;background:#1a1f27;border:1px solid #232a35;color:#7d8798;font-size:8px;line-height:14px;text-align:center;overflow:hidden}
+.row{height:26px;border-bottom:1px solid #1b212a;display:flex;align-items:center;padding:0 8px;gap:8px;color:#c8ced8}
+.row .b{color:#8fb0ff;font-variant-numeric:tabular-nums}
+.badge{background:#1c2534;border:1px solid #2a3a55;color:#9db9ff;border-radius:4px;padding:1px 5px;font-size:10px}
+.scroll{position:absolute;left:0;top:0;right:0;bottom:0;overflow-y:auto}
+.spacer{position:relative;width:100%}
+.abs-row{position:absolute;left:0;right:0;height:26px;border-bottom:1px solid #1b212a;display:flex;align-items:center;padding:0 8px;gap:8px;color:#c8ced8;background:var(--bg)}
+.orb{position:absolute;width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#7c9cff,#37d2a0);will-change:transform}
+.blob{position:absolute;width:180px;height:180px;border-radius:50%;filter:blur(2px);opacity:.85}
+.glass{position:absolute;left:340px;top:180px;width:240px;height:160px;border-radius:12px;background:rgba(20,26,36,.42);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(18px);display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px}
+.glass-full{position:absolute;left:0;top:0;right:0;bottom:0;backdrop-filter:blur(14px);background:rgba(10,14,20,.25)}
+.conicwrap{position:absolute;left:-240px;top:-240px;width:1440px;height:1440px;background:conic-gradient(from 0deg,#7c9cff,#37d2a0,#ff7ca8,#7c9cff);animation:spin 6s linear infinite}
+.conicpaint{position:absolute;left:0;top:0;right:0;bottom:0;background:conic-gradient(from var(--a),#7c9cff,#37d2a0,#ff7ca8,#7c9cff);animation:angle 4s linear infinite}
+.filterlayer{position:absolute;left:0;top:0;right:0;bottom:0;filter:blur(var(--b));background:repeating-linear-gradient(45deg,#7c9cff 0 24px,#37d2a0 24px 48px,#ff7ca8 48px 72px);animation:breathe 3s ease-in-out infinite}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@property --b{syntax:"<length>";inherits:false;initial-value:8px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes angle{to{--a:360deg}}
+@keyframes breathe{0%{--b:6px}50%{--b:22px}100%{--b:6px}}
+@keyframes drift{0%{transform:translate3d(0,0,0)}50%{transform:translate3d(220px,60px,0)}100%{transform:translate3d(0,0,0)}}
+@keyframes fade{0%,100%{opacity:.2}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div id="hud"></div>
+<script>
+(function(){
+  "use strict";
+  var root = document.getElementById("root");
+  var hud = document.getElementById("hud");
+  var caseName = (location.hash || "#blank").slice(1) || "blank";
+  var debug = /[?&]debug=1/.test(location.search);
+  var bridgeReady = false;
+  var sentReady = false;
+  var rafTimes = [];
+  var lastTs = 0;
+  var long16 = 0, long33 = 0;
+  var errors = [];
+
+  function nodeCount(){ return document.getElementsByTagName("*").length; }
+
+  function bridge(op, payload){
+    try{
+      if(window.zzBench && typeof zzBench.call === "function"){ zzBench.call(op, payload); return true; }
+    }catch(e){}
+    return false;
+  }
+
+  function reportLog(msg){
+    errors.push(String(msg));
+    if(errors.length > 20) errors.shift();
+    bridge("log", String(msg));
+  }
+
+  window.onerror = function(msg, src, line, col){
+    reportLog("js: " + msg + " @" + src + ":" + line + ":" + col);
+  };
+  var origError = console.error;
+  console.error = function(){
+    var parts = [];
+    for(var i=0;i<arguments.length;i++){ parts.push(String(arguments[i])); }
+    reportLog("console.error: " + parts.join(" "));
+    try{ origError.apply(console, arguments); }catch(e){}
+  };
+
+  function rafStats(){
+    var n = rafTimes.length;
+    if(!n) return { n:0, fps:0, meanMs:0, p95Ms:0, maxMs:0 };
+    var sum = 0, max = 0;
+    var arr = rafTimes.slice().sort(function(a,b){return a-b;});
+    for(var i=0;i<n;i++){ sum += rafTimes[i]; if(rafTimes[i] > max) max = rafTimes[i]; }
+    var p95 = arr[Math.min(n-1, Math.floor(n*0.95))];
+    return { n:n, fps: 1000/(sum/n), meanMs: sum/n, p95Ms: p95, maxMs: max, long16: long16, long33: long33 };
+  }
+
+  function tick(ts){
+    if(lastTs){
+      var dt = ts - lastTs;
+      rafTimes.push(dt);
+      if(rafTimes.length > 900) rafTimes.shift();
+      if(dt > 16.7) long16++;
+      if(dt > 33.4) long33++;
+    }
+    lastTs = ts;
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+
+  function el(tag, cls, text){
+    var e = document.createElement(tag);
+    if(cls) e.className = cls;
+    if(text != null) e.textContent = text;
+    return e;
+  }
+
+  function buildStatic(n){
+    var g = el("div","grid");
+    var frag = document.createDocumentFragment();
+    for(var i=0;i<n;i++){ frag.appendChild(el("div","cell", String(i % 1000))); }
+    g.appendChild(frag);
+    root.appendChild(g);
+  }
+
+  function buildRows(n, virtual){
+    var scroll = el("div","scroll");
+    var total = n * 26;
+    if(virtual){
+      var spacer = el("div","spacer");
+      spacer.style.height = total + "px";
+      var layer = el("div","layer");
+      spacer.appendChild(layer);
+      scroll.appendChild(spacer);
+      var render = function(){
+        var top = scroll.scrollTop;
+        var start = Math.max(0, Math.floor(top/26) - 2);
+        var end = Math.min(n, start + 26);
+        var htmlParts = [];
+        for(var i=start;i<end;i++){
+          htmlParts.push('<div class="abs-row" style="top:' + (i*26) + 'px"><span class="b">#' + String(i+1).padStart(4,"0") + '</span><span>player_' + i + '</span><span class="badge">' + (i%7===0?"ban":"ok") + '</span></div>');
+        }
+        layer.innerHTML = htmlParts.join("");
+      };
+      scroll.onscroll = render;
+      root.appendChild(scroll);
+      render();
+      window.__rowRender = render;
+    } else {
+      var frag = document.createDocumentFragment();
+      for(var i=0;i<n;i++){
+        var r = el("div","row");
+        r.appendChild(el("span","b","#" + String(i+1).padStart(4,"0")));
+        r.appendChild(el("span",null,"player_" + i));
+        r.appendChild(el("span","badge", i%7===0?"ban":"ok"));
+        frag.appendChild(r);
+      }
+      scroll.appendChild(frag);
+      root.appendChild(scroll);
+    }
+  }
+
+  function buildAnim(kind){
+    buildStatic(2000);
+    var layer = el("div","layer");
+    layer.style.position = "absolute";
+    layer.style.left = "0"; layer.style.top = "0"; layer.style.right = "0"; layer.style.bottom = "0";
+    for(var i=0;i<40;i++){
+      var o = el("div","orb");
+      o.style.left = ((i%10)*92) + "px";
+      o.style.top = (Math.floor(i/10)*120 + 20) + "px";
+      o.style.animation = (kind === "opacity")
+        ? "fade " + (1.4 + (i%5)*0.2) + "s ease-in-out infinite"
+        : "drift " + (2.2 + (i%6)*0.3) + "s ease-in-out infinite";
+      if(kind === "opacity"){ o.style.background = "linear-gradient(135deg,#7c9cff,#ff7ca8)"; }
+      layer.appendChild(o);
+    }
+    root.appendChild(layer);
+  }
+
+  function buildBackdropSmall(animated, withGlass){
+    var layer = el("div","layer");
+    layer.style.position = "absolute";
+    layer.style.left = "0"; layer.style.top = "0"; layer.style.right = "0"; layer.style.bottom = "0";
+    var colors = ["#7c9cff","#37d2a0","#ff7ca8","#ffc46b","#9d7cff","#4bd6ff"];
+    for(var i=0;i<24;i++){
+      var b = el("div","blob");
+      b.style.left = ((i%6)*150) + "px";
+      b.style.top = (Math.floor(i/6)*130) + "px";
+      b.style.background = colors[i%colors.length];
+      if(animated){ b.style.animation = "drift " + (2 + (i%5)*0.4) + "s ease-in-out infinite"; }
+      layer.appendChild(b);
+    }
+    root.appendChild(layer);
+    if(withGlass !== false){
+      var glass = el("div","glass","backdrop-filter: blur(18px)");
+      root.appendChild(glass);
+    }
+  }
+
+  function buildBackdropFull(animated, withGlass){
+    var c = el("div","conicwrap");
+    if(animated === false){ c.style.animation = "none"; }
+    root.appendChild(c);
+    if(withGlass !== false){
+      var g = el("div","glass-full","");
+      root.appendChild(g);
+    }
+  }
+
+  function buildConic(kind){
+    if(kind === "transform"){
+      root.appendChild(el("div","conicwrap"));
+    } else {
+      root.appendChild(el("div","conicpaint"));
+    }
+  }
+
+  function buildFilterBlur(){
+    var bg = el("div","layer");
+    bg.style.position="absolute"; bg.style.left="0"; bg.style.top="0"; bg.style.right="0"; bg.style.bottom="0";
+    bg.style.background="linear-gradient(135deg,#7c9cff,#37d2a0,#ff7ca8)";
+    root.appendChild(bg);
+    root.appendChild(el("div","filterlayer"));
+  }
+
+  function build(){
+    if(caseName === "blank"){ return; }
+    if(caseName === "static_small"){ buildStatic(300); return; }
+    if(caseName === "static_2000"){ buildStatic(2000); return; }
+    if(caseName === "static_5000"){ buildStatic(5000); return; }
+    if(caseName === "static_10000"){ buildStatic(10000); return; }
+    if(caseName === "anim_transform"){ buildAnim("transform"); return; }
+    if(caseName === "anim_opacity"){ buildAnim("opacity"); return; }
+    if(caseName === "backdrop_small"){ buildBackdropSmall(true, true); return; }
+    if(caseName === "backdrop_static"){ buildBackdropSmall(false, true); return; }
+    if(caseName === "backdrop_anim_noglass"){ buildBackdropSmall(true, false); return; }
+    if(caseName === "backdrop_static_noglass"){ buildBackdropSmall(false, false); return; }
+    if(caseName === "backdrop_full"){ buildBackdropFull(true, true); return; }
+    if(caseName === "backdrop_full_noglass"){ buildBackdropFull(true, false); return; }
+    if(caseName === "backdrop_full_static_glass"){ buildBackdropFull(false, true); return; }
+    if(caseName === "bg_conic_transform"){ buildConic("transform"); return; }
+    if(caseName === "bg_conic_paint"){ buildConic("paint"); return; }
+    if(caseName === "filter_blur_anim"){ buildFilterBlur(); return; }
+    if(caseName === "list_full_2000"){ buildRows(2000,false); return; }
+    if(caseName === "list_virtual_2000"){ buildRows(2000,true); return; }
+    buildStatic(300);
+  }
+
+  function sendReady(){
+    if(sentReady) return;
+    sentReady = true;
+    var stats = rafStats();
+    var syncEcho = null;
+    try { syncEcho = zzBench.call("echo", "ping"); } catch (e) { syncEcho = "throw:" + (e && e.message ? e.message : e); }
+    var animCount = -1;
+    try { animCount = document.getAnimations ? document.getAnimations().length : -2; } catch (e) { animCount = -3; }
+    var payload = JSON.stringify({
+      case: caseName,
+      nodes: nodeCount(),
+      href: location.href,
+      dpr: window.devicePixelRatio,
+      w: window.innerWidth,
+      h: window.innerHeight,
+      syncEcho: syncEcho,
+      animations: animCount,
+      prefersReducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+      raf: stats
+    });
+    bridge("ready", payload);
+  }
+
+  function bridgeWatch(){
+    if(window.zzBench && typeof zzBench.call === "function"){
+      if(!bridgeReady){ bridgeReady = true; }
+      if(!sentReady){ requestAnimationFrame(function(){ requestAnimationFrame(sendReady); }); }
+      return;
+    }
+    setTimeout(bridgeWatch, 80);
+  }
+
+  window.zzBenchPage = {
+    onBridgeReady: function(){ bridgeWatch(); },
+    ping: function(){ if(window.zzBench){ bridgeWatch(); } },
+    report: function(){
+      var s = rafStats();
+      s.nodes = nodeCount();
+      bridge("stats", JSON.stringify(s));
+    }
+  };
+
+  try{
+    build();
+  }catch(e){
+    reportLog("build failed: " + (e && e.stack ? e.stack : e));
+  }
+
+  if(debug){
+    hud.style.display = "block";
+    setInterval(function(){
+      var s = rafStats();
+      hud.textContent = "case " + caseName + "\nfps " + s.fps.toFixed(1) + "\nnodes " + nodeCount() + "\nraf " + s.n;
+    }, 250);
+  }
+
+  window.__bench = {
+    caseName: caseName,
+    stats: rafStats,
+    nodes: nodeCount,
+    errors: errors
+  };
+
+  bridgeWatch();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+{
+	"schema": 1,
+	"finished": 1792257239,
+	"started": 1792257210,
+	"cases": [
+		{
+			"over16": 3,
+			"frames": 600,
+			"reason": "ok",
+			"id": "baseline_start",
+			"fpsSys": 117.07434490172254,
+			"dtSys": {
+				"max": 0.018331499999998613,
+				"p99": 0.01325339999999997,
+				"mean": 0.008541581,
+				"n": 600,
+				"fps": 117.07434490172254,
+				"p95": 0.01163969999999992,
+				"min": 0.003837799999999447,
+				"p50": 0.008244700000000549
+			},
+			"readyMs": -1,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#blank",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 16.665999999999997,
+						"long33": 0,
+						"p95Ms": 16.665999999999997,
+						"meanMs": 16.665999999999997,
+						"n": 2,
+						"fps": 60.00240009600385,
+						"long16": 0
+					},
+					"w": 960,
+					"h": 540,
+					"case": "blank",
+					"nodes": 9,
+					"animations": 0
+				}
+			},
+			"id": "blank",
+			"fpsSys": 116.04398624089669,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.015285599999998567,
+				"p99": 0.012557599999997393,
+				"mean": 0.008617421999999996,
+				"n": 600,
+				"fps": 116.04398624089669,
+				"p95": 0.011617900000000958,
+				"min": 0.0052997999999995216,
+				"p50": 0.00846040000000059
+			},
+			"readyMs": 6783,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#static_small",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 49.99799999999999,
+						"long33": 1,
+						"p95Ms": 49.99799999999999,
+						"meanMs": 24.999,
+						"n": 4,
+						"fps": 40.00160006400256,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "static_small",
+					"nodes": 310,
+					"animations": 0
+				}
+			},
+			"id": "static_small",
+			"fpsSys": 117.3568307787848,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.014849999999999142,
+				"p99": 0.012760399999997674,
+				"mean": 0.008521020833333335,
+				"n": 600,
+				"fps": 117.3568307787848,
+				"p95": 0.011327999999998895,
+				"min": 0.004700599999999611,
+				"p50": 0.008371600000000257
+			},
+			"readyMs": 6784,
+			"ok": true,
+			"over33": 0
+		}
+	],
+	"js_console": [],
+	"env": {
+		"version": 261014,
+		"singleplayer": true,
+		"scrw": 2560,
+		"fps_max": "0",
+		"gamemode": "sandbox",
+		"os_time": 1792257210,
+		"scrh": 1600,
+		"cpu": "?",
+		"map": "gm_flatgrass"
+	}
+}

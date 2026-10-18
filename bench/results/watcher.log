@@ -1,0 +1,3 @@
+[00:46:50] waiting: threshold=900s poll=10s
+[00:56:12] gmod is foreground again; away timer reset from 30s
+[00:56:22] gmod is not running; ready for benchmark

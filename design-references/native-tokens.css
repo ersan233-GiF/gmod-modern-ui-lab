@@ -1,0 +1,43 @@
+/* Native Ultra ULX design tokens, extracted from ultra-ulx-4x-体检/design/app.
+   Values are measured from the owner's icon version, not invented. */
+:root {
+  --canvas-bg: #dae8fc;
+  --surface: #ffffff;
+  --ink: #000000;
+  --muted: #818181;
+  --accent: #6c8ebf;
+  --status: #00ff00;
+  --ctrl-min: #00c853;
+  --ctrl-max: #ffb300;
+  --ctrl-close: #e53935;
+
+  --border-width: 1px;
+  --shadow: none;
+
+  --font-ui: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --fs-topbar: 12px;
+  --fs-title: 18px;
+  --fs-sub: 8px;
+  --fs-bottombar: 8px;
+  --fs-user: 10px;
+  --fs-search: 11px;
+  --fs-btn: 12px;
+
+  --margin: 5px;
+  --topbar-h: 30px;
+  --bottombar-h: 30px;
+  --sidebar-w: 165px;
+  --mainhdr-h: 30px;
+
+  --radius-topbar: 15px;
+  --radius-sidebar: 3px;
+  --radius-userpanel: 9px;
+  --radius-bottombar: 17px;
+  --radius-mainhdr: 15px;
+  --radius-mainpanel: 1px;
+
+  --anim-phase1: 500ms;
+  --anim-phase2: 500ms;
+  --anim-phase3: 400ms;
+  --anim-stagger: 21ms;
+}

@@ -1,0 +1,2161 @@
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_dhtml_perf_test'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261013_220744.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (06:07:44) //
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.09.22 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (06:07:47)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+[DSH] client bridge up v1.0.0
+[PERF] harness loaded
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 3 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1791929274.json (addons: 2)
+[PERF] closed  avg=74.7  min=32.6  max=109.4  frames=290
+[PERF] open  avg=60.1  min=0.2  max=84.9  frames=240
+[PERF] after close  avg=19.9  min=0.2  max=29.4  frames=80
+[PERF] open  avg=19.8  min=0.0  max=26.9  frames=80
+[PERF] after close  avg=76.7  min=0.0  max=125.2  frames=300
+您正在 My Garry's Mod Server 上游玩，祝您愉快！
+Dropped b春树 (76561198866528219) from server (Server shutting down)
+Host_WriteConfiguration: Wrote cfg/config.cfg
+Cleaning temporary files...
+InstallChangeCallback called with NULL callback, ignoring!!!
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_cef_probe'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261013_223439.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (06:34:39) //
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.09.22 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (06:34:42)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+[DSH] client bridge up v1.0.0
+[CEFPROBE] loaded
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 3 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1791930889.json (addons: 2)
+[CEFPROBE] written 23 bytes
+[CEFPROBE] written 1129 bytes
+您正在 My Garry's Mod Server 上游玩，祝您愉快！
+Dropped b春树 (76561198866528219) from server (Server shutting down)
+Host_WriteConfiguration: Wrote cfg/config.cfg
+Cleaning temporary files...
+InstallChangeCallback called with NULL callback, ignoring!!!
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_bhop_lab'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261016_153738.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (23:37:38) //
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (23:37:41)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/client/recorder.lua:123: function arguments expected near 'and'
+  1. unknown - addons/zz_bhop_lab/lua/autorun/client/bhop_lab.lua:2
+
+[DSH] client bridge up v1.0.0
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 3 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1792165068.json (addons: 2)
+[bhop_lab] selftest armed tag=20261016_233943
+
+[bhop_lab] phase 1/4 ground ticks=90
+[ULX] hook SetupMove (BhopLabSelfTest) failed: addons/zz_bhop_lab/lua/gmod_bhop_lab/selftest.lua:147: attempt to call method 'SetForwardMove' (a nil value)
+服务器 'sv_airaccelerate' 参数改为 2000
+服务器 'sv_accelerate' 参数改为 5
+服务器 'sv_friction' 参数改为 4
+服务器 'sv_stopspeed' 参数改为 75
+服务器 'sv_gravity' 参数改为 800
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+[bhop_lab] running=true phase=1 tick=0 rows=0
+您正在 My Garry's Mod Server 上游玩，祝您愉快！
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/client/recorder.lua:123: function arguments expected near 'and'
+  1. unknown - addons/zz_bhop_lab/lua/autorun/client/bhop_lab.lua:2
+
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_bhop_lab'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261016_154328.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (23:43:28) //
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (23:43:30)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/client/recorder.lua:123: function arguments expected near 'and'
+  1. unknown - addons/zz_bhop_lab/lua/autorun/client/bhop_lab.lua:2
+
+[DSH] client bridge up v1.0.0
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 2 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1792165417.json (addons: 2)
+[bhop_lab] selftest armed tag=20261016_234506
+
+[bhop_lab] phase 1/4 ground ticks=90
+服务器 'sv_airaccelerate' 参数改为 2000
+服务器 'sv_accelerate' 参数改为 5
+服务器 'sv_friction' 参数改为 4
+服务器 'sv_stopspeed' 参数改为 75
+服务器 'sv_gravity' 参数改为 800
+[bhop_lab] phase ground rows=90 peak=250.0 air=0
+[bhop_lab] phase 2/4 friction ticks=90
+[bhop_lab] phase friction rows=90 peak=0.0 air=0
+[bhop_lab] phase 3/4 air ticks=240
+[bhop_lab] phase air rows=240 peak=125.0 air=47
+[bhop_lab] phase 4/4 bhop ticks=1200
+[bhop_lab] phase bhop rows=1200 peak=125.0 air=47
+[bhop_lab] selftest complete tag=20261016_234506
+服务器 'sv_airaccelerate' 参数改为 10
+服务器 'sv_accelerate' 参数改为 10
+服务器 'sv_friction' 参数改为 8
+服务器 'sv_stopspeed' 参数改为 10
+服务器 'sv_gravity' 参数改为 600
+
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_bhop_lab'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261016_154717.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (23:47:17) //
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/selftest.lua:187: unfinished string near '",'
+  1. unknown - addons/zz_bhop_lab/lua/autorun/server/bhop_lab.lua:5
+
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (23:47:19)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/client/recorder.lua:123: function arguments expected near 'and'
+  1. unknown - addons/zz_bhop_lab/lua/autorun/client/bhop_lab.lua:2
+
+[DSH] client bridge up v1.0.0
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 2 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1792165646.json (addons: 2)
+Unknown command: bhop_lab_probe
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/selftest.lua:227: unexpected symbol near ','
+  1. unknown - addons/zz_bhop_lab/lua/autorun/server/bhop_lab.lua:5
+
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_bhop_lab'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261016_155013.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (23:50:14) //
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/selftest.lua:227: unexpected symbol near ','
+  1. unknown - addons/zz_bhop_lab/lua/autorun/server/bhop_lab.lua:5
+
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (23:50:15)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+[DSH] client bridge up v1.0.0
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 2 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1792165823.json (addons: 2)
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/Ultra ULX Dev Tools'
+Adding Filesystem Addon 'addons/zz_bhop_lab'
+Adding Filesystem Addon 'addons/zz_dsh_bridge'
+Adding Filesystem Addon 'addons/zz_ulxproto_test'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 2 of 2 workshop addons!
+[GLuaLS] DEBUG READY: rdb module loaded and enabled.
+[GLuaLS] rdb network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261016_160003.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: init + theme + layout + modern_layout //
+// Adding Main Modules..     //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (00:00:03) //
+
+[zz_bhop_lab] addons/zz_bhop_lab/lua/gmod_bhop_lab/selftest.lua:227: unexpected symbol near ','
+  1. unknown - addons/zz_bhop_lab/lua/autorun/server/bhop_lab.lua:5
+
+[DSH] server bridge up v1.0.0 (poll 0.20s)
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_construct
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] DEBUG READY: rdb_client module loaded and enabled.
+[GLuaLS] rdb_client network mode: localhost-only (default). Use -rdb_allow_remote to allow remote debugger connections.
+[GLuaLS] rdb_client activation mode: continue running on activate (default). Use -rdb_pause_on_activate [seconds] to pause on activate.
+[ULX] 客户端模块加载中... (00:00:05)
+// Ultra ULX v2.98.52 starting
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] theme 接入点已就绪（骨架，未启用）
+[XGUI] 布局引擎已加载
+[XGUI] modern_layout 接入点已就绪（骨架，未启用）
+[XGUI] 框架初始化完成
+[ultra_observe] module loaded (client realm)
+[ultra_observe] module loaded (client realm)
+[DSH] client bridge up v1.0.0
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 2 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_construct。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+
+[ultra ulx] addons/ultra ulx/lua/ulx/xgui/items.lua:229: bad argument #1 to 'ipairs' (table expected, got nil)
+  1. ipairs - [C]:-1
+   2. refresh - addons/ultra ulx/lua/ulx/xgui/items.lua:229
+    3. unknown - addons/ultra ulx/lua/ulx/xgui/items.lua:380
+     4. include - [C]:-1
+      5. loadAllModules - addons/ultra ulx/lua/ulx/xgui/framework/init.lua:78
+       6. unknown - addons/ultra ulx/lua/ulx/modules/cl/xgui_client.lua:67
+        7. pcall - [C]:-1
+         8. Call - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+          9. unknown - addons/ultra ulx/lua/ulx/cl_init.lua:29
+           10. pcall - [C]:-1
+            11. unknown - addons/ultra ulx/lua/ulx/shared/hook.lua:77
+
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Unknown command: bhop_lab_probe
+Redownloading all lightmaps
+[ULXPROBE] boot: bridge enable requested
+Tried to look up command sv_pure as if it were a variable.
+[ultra_observe] dumped -> ultra_ulx_dev_bridge/observe/observe_1792166412.json (addons: 2)
+'userconfig.cfg' not present; not executing.
+Host_WriteConfiguration: Wrote cfg/config.cfg
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Changing resolutions from (800, 600) -> (2560, 1600)
+'userconfig.cfg' not present; not executing.
+Host_WriteConfiguration: Wrote cfg/config.cfg
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Dropped b春树 (76561198866528219) from server (Disconnect by user.)
+Unknown command "if"
+Network: IP 192.168.31.111, mode MP, dedicated No, ports 27015 SV / 55190 CL
+Connecting to 45.125.44.79:27807...
+Connected to 45.125.44.79:27807
+
+BunnyHop 兔子跳 - 1服 [128Tick]
+Gamemode: Bunny Hop - 兔子跳 (bunnyhop)
+Map: bhop_grapefruit
+Players: 1 / 128
+Build: 2026.04.29 (10034)
+Server Number: 30
+76561198866528219
+
+Refusing to download 'maps\bhop_grapefruit.nav' from the server! (invalid path)
+HTTP ERROR 8 (File doesn't exist) downloading https://gmodfastdownload.oss-cn-beijing.aliyuncs.com/maps/graphs/bhop_grapefruit.ain.bz2
+HTTP ERROR 8 (File doesn't exist) downloading https://gmodfastdownload.oss-cn-beijing.aliyuncs.com/maps/graphs/bhop_grapefruit.ain
+Lua cache is up to date
+Clientside Lua startup!
+111
+(SAM) Loading...
+(SAM) Loaded!
+Reloaded Control: VoiceNotify
+11
+--- Missing Vgui material sprites/scope
+Reinitialized 0 predictable entities
+Redownloading all lightmaps
+Unknown command: if
+
+
+
+
+BunnyHop 兔子跳 - 1服 [128Tick]
+Gamemode: Bunny Hop - 兔子跳 (bunnyhop)
+Map: bhop_behomeby10
+Players: 1 / 128
+Build: 2026.04.29 (10034)
+Server Number: 31
+76561198866528219
+
+HTTP ERROR 8 (File doesn't exist) downloading https://gmodfastdownload.oss-cn-beijing.aliyuncs.com/maps/graphs/bhop_behomeby10.ain.bz2
+HTTP ERROR 8 (File doesn't exist) downloading https://gmodfastdownload.oss-cn-beijing.aliyuncs.com/maps/graphs/bhop_behomeby10.ain
+env_cubemap used on world geometry without rebuilding map. . ignoring: resort/stone/marble_black01
+env_cubemap used on world geometry without rebuilding map. . ignoring: resort/interior/tiles02
+Lua cache is up to date
+Clientside Lua startup!
+111
+(SAM) Loading...
+(SAM) Loaded!
+Reloaded Control: VoiceNotify
+11
+--- Missing Vgui material sprites/scope
+env_cubemap used on world geometry without rebuilding map. . ignoring: resort/stone/marble_black01
+env_cubemap used on world geometry without rebuilding map. . ignoring: resort/interior/tiles02
+Redownloading all lightmaps
+[HTML] https://docs.luna.blue/bhop/:1433: Enabled live reload
+
+
+
+
+Unknown command: bhop_strafe_status
+
+
+Host_WriteConfiguration: Wrote cfg/config.cfg
+Restoring gamemode to sandbox
+Cleaning temporary files...
+Cleaning up temp file 'download/user_custom/1e/1e8e0adf.dat'
+Cleaning up temp file 'download/user_custom/88/882ab71a.dat'
+Cleaning up temp file 'download/user_custom/8c/8c1c3c7c.dat'
+Cleaning up temp file 'download/user_custom/a1/a1ea7417.dat'
+InstallChangeCallback called with NULL callback, ignoring!!!
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261017_165714.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] 道具 [武器] 已注册 15 项
+[ULX] 道具 [CSS武器] 已注册 26 项
+[ULX] 道具 [工具] 已注册 5 项
+[ULX] 道具 [弹药] 已注册 13 项
+[ULX] 道具 [道具] 已注册 13 项
+[ULX] 道具 [座椅] 已注册 4 项 | 热检测跳过 3 项(需挂载对应游戏)
+[ULX] 道具 [载具] 已注册 5 项
+[ULX] 道具自动发现: 0 SWEPs, 0 SENTs
+[ULX] 道具热检测注册引擎已初始化 (已挂载: cstrike, dod)
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: layout //
+// Adding Main Modules..     //
+//  ai_bot.lua               //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_ai_bot.lua            //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (00:57:15) //
+Using map cycle file cfg/mapcycle.txt.
+[ULX] 道具 [座椅] 无可用项 (3 项需挂载对应游戏)
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+[ULX] 客户端模块加载中... (00:57:17)
+// Ultra ULX v2.98.52 starting
+[ULX] 道具 [武器] 已注册 15 项
+[ULX] 道具 [CSS武器] 已注册 26 项
+[ULX] 道具 [工具] 已注册 5 项
+[ULX] 道具 [弹药] 已注册 13 项
+[ULX] 道具 [道具] 已注册 13 项
+[ULX] 道具 [座椅] 已注册 4 项 | 热检测跳过 3 项(需挂载对应游戏)
+[ULX] 道具 [载具] 已注册 5 项
+[ULX] 道具自动发现: 0 SWEPs, 0 SENTs
+[ULX] 道具热检测注册引擎已初始化 (已挂载: cstrike, dod)
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] 框架初始化完成
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 3 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_flatgrass。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   ai_bot.lua //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+[ULX] 道具模块已注册
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+[ULX] 道具 [座椅] 无可用项 (3 项需挂载对应游戏)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 2560x1600 mode=full
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:389
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:390
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=420 mean=10.128ms p95=13.601ms fps=98.7
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=420 mean=9.626ms p95=12.207ms fps=103.9
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=420 mean=9.569ms p95=12.242ms fps=104.5
+[zz_ui_bench] start static_2000 page=static_2000
+[zz_ui_bench] sampling static_2000
+[zz_ui_bench] case static_2000          ok=true frames=420 mean=10.026ms p95=12.953ms fps=99.7
+[zz_ui_bench] start static_5000 page=static_5000
+[zz_ui_bench] sampling static_5000
+[zz_ui_bench] case static_5000          ok=true frames=420 mean=9.338ms p95=11.581ms fps=107.1
+[zz_ui_bench] start static_10000 page=static_10000
+[zz_ui_bench] sampling static_10000
+[zz_ui_bench] case static_10000         ok=true frames=420 mean=9.906ms p95=12.831ms fps=101.0
+[zz_ui_bench] start anim_transform page=anim_transform
+[zz_ui_bench] sampling anim_transform
+[zz_ui_bench] case anim_transform       ok=true frames=420 mean=11.488ms p95=16.697ms fps=87.0
+[zz_ui_bench] start anim_opacity page=anim_opacity
+[zz_ui_bench] sampling anim_opacity
+[zz_ui_bench] case anim_opacity         ok=true frames=420 mean=10.679ms p95=16.749ms fps=93.6
+[zz_ui_bench] start backdrop_small page=backdrop_small
+[zz_ui_bench] sampling backdrop_small
+[zz_ui_bench] case backdrop_small       ok=true frames=420 mean=10.837ms p95=18.198ms fps=92.3
+[zz_ui_bench] start backdrop_static page=backdrop_static
+[zz_ui_bench] sampling backdrop_static
+[zz_ui_bench] case backdrop_static      ok=true frames=420 mean=9.584ms p95=12.202ms fps=104.3
+[zz_ui_bench] start backdrop_full page=backdrop_full
+[zz_ui_bench] sampling backdrop_full
+[zz_ui_bench] case backdrop_full        ok=true frames=420 mean=11.044ms p95=19.660ms fps=90.5
+[zz_ui_bench] start bg_conic_transform page=bg_conic_transform
+[zz_ui_bench] sampling bg_conic_transform
+[zz_ui_bench] case bg_conic_transform   ok=true frames=420 mean=11.708ms p95=17.195ms fps=85.4
+[zz_ui_bench] start bg_conic_paint page=bg_conic_paint
+[zz_ui_bench] sampling bg_conic_paint
+[zz_ui_bench] case bg_conic_paint       ok=true frames=420 mean=11.919ms p95=17.128ms fps=83.9
+[zz_ui_bench] start filter_blur_anim page=filter_blur_anim
+[zz_ui_bench] sampling filter_blur_anim
+[zz_ui_bench] case filter_blur_anim     ok=true frames=420 mean=12.652ms p95=18.216ms fps=79.0
+[zz_ui_bench] start list_full_2000 page=list_full_2000
+[zz_ui_bench] sampling list_full_2000
+[zz_ui_bench] case list_full_2000       ok=true frames=420 mean=10.043ms p95=12.795ms fps=99.6
+[zz_ui_bench] start list_virtual_2000 page=list_virtual_2000
+[zz_ui_bench] sampling list_virtual_2000
+[zz_ui_bench] case list_virtual_2000    ok=true frames=420 mean=10.084ms p95=12.932ms fps=99.2
+[zz_ui_bench] start hidden_anim page=anim_transform
+[zz_ui_bench] panel hidden before sampling
+[zz_ui_bench] sampling hidden_anim
+[zz_ui_bench] case hidden_anim          ok=true frames=420 mean=10.585ms p95=13.968ms fps=94.5
+[zz_ui_bench] start baseline_end page=nil
+[zz_ui_bench] sampling baseline_end
+[zz_ui_bench] case baseline_end         ok=true frames=420 mean=9.532ms p95=12.088ms fps=104.9
+[zz_ui_bench] all cases done; opening showcase
+[zz_ui_bench] showcase url=asset://garrysmod/html/zz_bench/demo/index.html
+
+[zz_ui_bench] addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:344: bad argument #2 to 'Exists' (string expected, got no value)
+  1. Exists - [C]:-1
+   2. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:344
+
+Timer Failed! [zz_ui_bench_showcase][@addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua (line 342)]
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/Ultra ULX'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+// Ultra ULX v2.98.52 starting
+[ULib UCL] Starting users backup…
+[ULib UCL] Backup written: data/ulib_backups/users_20261017_170219.txt
+[ULib UCL] Pruned 1 old backup(s).
+[ULX] 道具 [武器] 已注册 15 项
+[ULX] 道具 [CSS武器] 已注册 26 项
+[ULX] 道具 [工具] 已注册 5 项
+[ULX] 道具 [弹药] 已注册 13 项
+[ULX] 道具 [道具] 已注册 13 项
+[ULX] 道具 [座椅] 已注册 4 项 | 热检测跳过 3 项(需挂载对应游戏)
+[ULX] 道具 [载具] 已注册 5 项
+[ULX] 道具自动发现: 0 SWEPs, 0 SENTs
+[ULX] 道具热检测注册引擎已初始化 (已挂载: cstrike, dod)
+[ULX] stats module v1.0.0 loaded (sample 60s / flush 5s)
+[ULX] stats query API v1 loaded (access: ulx seelogs / ulx seealllogs)
+[ULX] stats export module v1.0.0 loaded (dir data/ultra_ulx/exports)
+///////////////////////////////
+// ULX GUI -- by Stickly Man //
+///////////////////////////////
+//  framework: layout //
+// Adding Main Modules..     //
+//  ai_bot.lua               //
+//  bans.lua                 //
+//  commands.lua             //
+//  groups.lua               //
+//  items.lua                //
+//  maps.lua                 //
+//  settings.lua             //
+//  xgui_core.lua            //
+// Adding Setting Modules..  //
+//  client.lua               //
+//  server.lua               //
+// Adding Gamemode Modules.. //
+//  sandbox.lua              //
+// Loading Server Modules..  //
+//  sv_ai_bot.lua            //
+//  sv_bans.lua              //
+//  sv_groups.lua            //
+//  sv_import.lua            //
+//  sv_items.lua             //
+//  sv_maps.lua              //
+//  sv_sandbox.lua           //
+//  sv_settings.lua          //
+// XGUI modules added!       //
+///////////////////////////////
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+// Ultra ULX v2.98.52 启动完成！ | ULX v3.81 | ULib v2.72 | by Team Ulysses & ersan233-GiF (01:02:20) //
+Using map cycle file cfg/mapcycle.txt.
+[ULX] 道具 [座椅] 无可用项 (3 项需挂载对应游戏)
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+[ULX] 客户端模块加载中... (01:02:21)
+// Ultra ULX v2.98.52 starting
+[ULX] 道具 [武器] 已注册 15 项
+[ULX] 道具 [CSS武器] 已注册 26 项
+[ULX] 道具 [工具] 已注册 5 项
+[ULX] 道具 [弹药] 已注册 13 项
+[ULX] 道具 [道具] 已注册 13 项
+[ULX] 道具 [座椅] 已注册 4 项 | 热检测跳过 3 项(需挂载对应游戏)
+[ULX] 道具 [载具] 已注册 5 项
+[ULX] 道具自动发现: 0 SWEPs, 0 SENTs
+[ULX] 道具热检测注册引擎已初始化 (已挂载: cstrike, dod)
+[ULX] 自动连跳已加载
+[ULX] Community extension loaded (30+ commands)
+[ULX] 坐标系统已加载
+[ULX] 扩展命令模块已加载
+[ULX] stats query client loaded
+[XGUI] 框架初始化完成
+客户端 "b春树" 已在服务器生成 <STEAM_0:1:453131245> (用时 2 秒).
+欢迎来到 My Garry's Mod Server！我们正在玩 gm_flatgrass。
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+// Loading GUI Modules... //
+//   ai_bot.lua //
+//   bans.lua //
+//   commands.lua //
+//   groups.lua //
+[ULX] 道具模块已注册
+//   items.lua //
+//   maps.lua //
+//   settings.lua //
+[ULX] 道具 [座椅] 无可用项 (3 项需挂载对应游戏)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 1280x720 mode=full
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:389
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:390
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=600 mean=3.009ms p95=4.567ms fps=332.3
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=600 mean=3.009ms p95=4.475ms fps=332.3
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=600 mean=2.744ms p95=4.009ms fps=364.5
+[zz_ui_bench] start static_2000 page=static_2000
+[zz_ui_bench] sampling static_2000
+[zz_ui_bench] case static_2000          ok=true frames=600 mean=3.294ms p95=4.657ms fps=303.6
+[zz_ui_bench] start static_5000 page=static_5000
+[zz_ui_bench] sampling static_5000
+[zz_ui_bench] case static_5000          ok=true frames=600 mean=3.147ms p95=4.416ms fps=317.8
+[zz_ui_bench] start static_10000 page=static_10000
+[zz_ui_bench] sampling static_10000
+[zz_ui_bench] case static_10000         ok=true frames=600 mean=3.015ms p95=4.398ms fps=331.7
+[zz_ui_bench] start anim_transform page=anim_transform
+[zz_ui_bench] sampling anim_transform
+[zz_ui_bench] case anim_transform       ok=true frames=600 mean=3.527ms p95=5.614ms fps=283.6
+[zz_ui_bench] start anim_opacity page=anim_opacity
+[zz_ui_bench] sampling anim_opacity
+[zz_ui_bench] case anim_opacity         ok=true frames=600 mean=3.288ms p95=5.663ms fps=304.1
+[zz_ui_bench] start backdrop_small page=backdrop_small
+[zz_ui_bench] sampling backdrop_small
+[zz_ui_bench] case backdrop_small       ok=true frames=600 mean=4.349ms p95=7.017ms fps=229.9
+[zz_ui_bench] start backdrop_static page=backdrop_static
+[zz_ui_bench] sampling backdrop_static
+[zz_ui_bench] case backdrop_static      ok=true frames=600 mean=3.140ms p95=4.492ms fps=318.4
+[zz_ui_bench] start backdrop_full page=backdrop_full
+[zz_ui_bench] sampling backdrop_full
+[zz_ui_bench] case backdrop_full        ok=true frames=600 mean=4.436ms p95=7.233ms fps=225.4
+[zz_ui_bench] start bg_conic_transform page=bg_conic_transform
+[zz_ui_bench] sampling bg_conic_transform
+[zz_ui_bench] case bg_conic_transform   ok=true frames=600 mean=3.702ms p95=5.837ms fps=270.1
+[zz_ui_bench] start bg_conic_paint page=bg_conic_paint
+[zz_ui_bench] sampling bg_conic_paint
+[zz_ui_bench] case bg_conic_paint       ok=true frames=600 mean=3.499ms p95=5.830ms fps=285.8
+[zz_ui_bench] start filter_blur_anim page=filter_blur_anim
+[zz_ui_bench] sampling filter_blur_anim
+[zz_ui_bench] case filter_blur_anim     ok=true frames=600 mean=4.501ms p95=6.704ms fps=222.2
+[zz_ui_bench] start list_full_2000 page=list_full_2000
+[zz_ui_bench] sampling list_full_2000
+[zz_ui_bench] case list_full_2000       ok=true frames=600 mean=3.332ms p95=4.783ms fps=300.1
+[zz_ui_bench] start list_virtual_2000 page=list_virtual_2000
+[zz_ui_bench] sampling list_virtual_2000
+[zz_ui_bench] case list_virtual_2000    ok=true frames=600 mean=2.797ms p95=4.106ms fps=357.5
+[zz_ui_bench] start hidden_anim page=anim_transform
+[zz_ui_bench] panel hidden before sampling
+[zz_ui_bench] sampling hidden_anim
+[zz_ui_bench] case hidden_anim          ok=true frames=600 mean=3.049ms p95=4.292ms fps=328.0
+[zz_ui_bench] start baseline_end page=nil
+[zz_ui_bench] sampling baseline_end
+[zz_ui_bench] case baseline_end         ok=true frames=600 mean=2.779ms p95=4.103ms fps=359.9
+[zz_ui_bench] all cases done; opening showcase
+[zz_ui_bench] showcase url=asset://garrysmod/html/zz_bench/demo/index.html
+[zz_ui_bench] continue flag found; quitting
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:319
+   2. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:349
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:349
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (quit)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:349
+
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 1280x720 mode=full
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:399
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:400
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=600 mean=2.625ms p95=3.881ms fps=380.9
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=600 mean=3.109ms p95=4.571ms fps=321.6
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=600 mean=2.845ms p95=4.119ms fps=351.5
+[zz_ui_bench] start static_2000 page=static_2000
+[zz_ui_bench] sampling static_2000
+[zz_ui_bench] case static_2000          ok=true frames=600 mean=2.698ms p95=4.002ms fps=370.7
+[zz_ui_bench] start static_5000 page=static_5000
+[zz_ui_bench] sampling static_5000
+[zz_ui_bench] case static_5000          ok=true frames=600 mean=2.795ms p95=4.090ms fps=357.8
+[zz_ui_bench] start static_10000 page=static_10000
+[zz_ui_bench] sampling static_10000
+[zz_ui_bench] case static_10000         ok=true frames=600 mean=2.671ms p95=3.902ms fps=374.4
+[zz_ui_bench] start anim_transform page=anim_transform
+[zz_ui_bench] sampling anim_transform
+[zz_ui_bench] case anim_transform       ok=true frames=600 mean=3.443ms p95=5.617ms fps=290.4
+[zz_ui_bench] start anim_opacity page=anim_opacity
+[zz_ui_bench] sampling anim_opacity
+[zz_ui_bench] case anim_opacity         ok=true frames=600 mean=3.628ms p95=6.207ms fps=275.6
+[zz_ui_bench] start backdrop_small page=backdrop_small
+[zz_ui_bench] sampling backdrop_small
+[zz_ui_bench] case backdrop_small       ok=true frames=600 mean=4.145ms p95=7.136ms fps=241.2
+[zz_ui_bench] start backdrop_static page=backdrop_static
+[zz_ui_bench] sampling backdrop_static
+[zz_ui_bench] case backdrop_static      ok=true frames=600 mean=3.520ms p95=5.405ms fps=284.1
+[zz_ui_bench] start backdrop_full page=backdrop_full
+[zz_ui_bench] sampling backdrop_full
+[zz_ui_bench] case backdrop_full        ok=true frames=600 mean=29.009ms p95=6.794ms fps=34.5
+[zz_ui_bench] start bg_conic_transform page=bg_conic_transform
+'userconfig.cfg' not present; not executing.
+Host_WriteConfiguration: Wrote cfg/config.cfg
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Changing resolutions from (1280, 720) -> (2560, 1600)
+'userconfig.cfg' not present; not executing.
+Host_WriteConfiguration: Wrote cfg/config.cfg
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+[zz_ui_bench] sampling bg_conic_transform
+Unknown command: ulx
+Unknown command: ulx
+Unknown command: ulx
+Unknown command: ulx
+Unknown command: ulx
+[zz_ui_bench] case bg_conic_transform   ok=true frames=600 mean=10.480ms p95=16.223ms fps=95.4
+[zz_ui_bench] start bg_conic_paint page=bg_conic_paint
+[zz_ui_bench] sampling bg_conic_paint
+[zz_ui_bench] case bg_conic_paint       ok=true frames=600 mean=12.440ms p95=38.672ms fps=80.4
+[zz_ui_bench] start filter_blur_anim page=filter_blur_anim
+[zz_ui_bench] sampling filter_blur_anim
+[zz_ui_bench] case filter_blur_anim     ok=true frames=600 mean=11.608ms p95=16.915ms fps=86.1
+[zz_ui_bench] start list_full_2000 page=list_full_2000
+[zz_ui_bench] sampling list_full_2000
+[zz_ui_bench] case list_full_2000       ok=true frames=600 mean=9.030ms p95=11.765ms fps=110.7
+[zz_ui_bench] start list_virtual_2000 page=list_virtual_2000
+[zz_ui_bench] sampling list_virtual_2000
+[zz_ui_bench] case list_virtual_2000    ok=true frames=600 mean=13.364ms p95=49.948ms fps=74.8
+[zz_ui_bench] start hidden_anim page=anim_transform
+[zz_ui_bench] panel hidden before sampling
+[zz_ui_bench] sampling hidden_anim
+[zz_ui_bench] case hidden_anim          ok=true frames=600 mean=12.440ms p95=49.473ms fps=80.4
+[zz_ui_bench] start baseline_end page=nil
+[zz_ui_bench] sampling baseline_end
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 4480x2800 mode=full
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:399
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:400
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=600 mean=7.870ms p95=10.544ms fps=127.1
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=600 mean=11.495ms p95=49.526ms fps=87.0
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=600 mean=13.544ms p95=49.744ms fps=73.8
+[zz_ui_bench] start static_2000 page=static_2000
+[zz_ui_bench] sampling static_2000
+[zz_ui_bench] case static_2000          ok=true frames=600 mean=9.454ms p95=12.428ms fps=105.8
+[zz_ui_bench] start static_5000 page=static_5000
+[zz_ui_bench] sampling static_5000
+[zz_ui_bench] case static_5000          ok=true frames=600 mean=26.536ms p95=49.913ms fps=37.7
+[zz_ui_bench] start static_10000 page=static_10000
+[zz_ui_bench] sampling static_10000
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 2560x1600 mode=smoke
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:399
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:400
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=600 mean=7.337ms p95=8.425ms fps=136.3
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=600 mean=7.701ms p95=8.622ms fps=129.9
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=600 mean=7.590ms p95=8.442ms fps=131.8
+[zz_ui_bench] all cases done; opening showcase
+[zz_ui_bench] showcase url=asset://garrysmod/html/zz_bench/demo/index.html
+[zz_ui_bench] continue flag found; quitting
+
+[zz_ui_bench] RunConsoleCommand: Command has invalid characters! (fps_max 0)
+	The first parameter of this function should contain only the command, the second parameter should contain arguments.
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. pcall - [C]:-1
+    3. run - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+     4. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:323
+      5. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:329
+       6. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+
+[zz_ui_bench] RunConsoleCommand: Command has invalid characters! (developer 0)
+	The first parameter of this function should contain only the command, the second parameter should contain arguments.
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. pcall - [C]:-1
+    3. run - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+     4. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:324
+      5. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:329
+       6. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+
+[zz_ui_bench] RunConsoleCommand: Command has invalid characters! (cl_showfps 1)
+	The first parameter of this function should contain only the command, the second parameter should contain arguments.
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. pcall - [C]:-1
+    3. run - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+     4. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:325
+      5. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:329
+       6. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (quit)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:330
+   2. pcall - [C]:-1
+    3. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:330
+     4. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 1463x914 mode=smoke
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:399
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:400
+
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (Ӧ�ó�����Ʋ�������ֹ���ļ���)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 2560x1600 mode=smoke
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:399
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:400
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=600 mean=8.542ms p95=11.640ms fps=117.1
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=600 mean=8.617ms p95=11.618ms fps=116.0
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=600 mean=8.521ms p95=11.328ms fps=117.4
+[zz_ui_bench] all cases done; opening showcase
+[zz_ui_bench] showcase url=asset://garrysmod/html/zz_bench/demo/index.html
+[zz_ui_bench] continue flag found; quitting
+
+[zz_ui_bench] RunConsoleCommand: Command has invalid characters! (fps_max 0)
+	The first parameter of this function should contain only the command, the second parameter should contain arguments.
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. pcall - [C]:-1
+    3. run - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+     4. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:323
+      5. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:329
+       6. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+
+[zz_ui_bench] RunConsoleCommand: Command has invalid characters! (developer 0)
+	The first parameter of this function should contain only the command, the second parameter should contain arguments.
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. pcall - [C]:-1
+    3. run - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+     4. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:324
+      5. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:329
+       6. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+
+[zz_ui_bench] RunConsoleCommand: Command has invalid characters! (cl_showfps 1)
+	The first parameter of this function should contain only the command, the second parameter should contain arguments.
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+   2. pcall - [C]:-1
+    3. run - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:320
+     4. restoreCvars - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:325
+      5. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:329
+       6. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (quit)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:330
+   2. pcall - [C]:-1
+    3. quitGame - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:330
+     4. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:359
+

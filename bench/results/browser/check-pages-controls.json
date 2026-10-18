@@ -1,0 +1,397 @@
+{
+ "benchUrl": "file:///D:/%E7%A8%8B%E5%BA%8F/harness%E8%BF%9C%E7%A8%8B/gmod-modern-ui-lab/bench/pages/index.html",
+ "cases": [
+  {
+   "name": "blank",
+   "nodes": 9,
+   "stats": {
+    "n": 86,
+    "fps": 100,
+    "meanMs": 10,
+    "p95Ms": 8.5,
+    "maxMs": 133.8,
+    "long16": 2,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "static_small",
+   "nodes": 310,
+   "stats": {
+    "n": 109,
+    "fps": 119.78021978021978,
+    "meanMs": 8.34862385321101,
+    "p95Ms": 8.400000000000091,
+    "maxMs": 8.5,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "static_2000",
+   "nodes": 2010,
+   "stats": {
+    "n": 106,
+    "fps": 119.77401129943503,
+    "meanMs": 8.349056603773585,
+    "p95Ms": 8.400000000000091,
+    "maxMs": 8.5,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "static_5000",
+   "nodes": 5010,
+   "stats": {
+    "n": 102,
+    "fps": 117.4709201888748,
+    "meanMs": 8.512745098039217,
+    "p95Ms": 8.400000000000091,
+    "maxMs": 25.1,
+    "long16": 1,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "static_10000",
+   "nodes": 10010,
+   "stats": {
+    "n": 180,
+    "fps": 117.17224319750032,
+    "meanMs": 8.534444444444444,
+    "p95Ms": 8.5,
+    "maxMs": 41.8,
+    "long16": 1,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "anim_transform",
+   "nodes": 2051,
+   "stats": {
+    "n": 103,
+    "fps": 115.28990373852699,
+    "meanMs": 8.67378640776699,
+    "p95Ms": 8.599999999999909,
+    "maxMs": 25.10000000000001,
+    "long16": 3,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "anim_opacity",
+   "nodes": 2051,
+   "stats": {
+    "n": 105,
+    "fps": 117.54169931713871,
+    "meanMs": 8.507619047619047,
+    "p95Ms": 8.5,
+    "maxMs": 16.699999999999996,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_small",
+   "nodes": 35,
+   "stats": {
+    "n": 89,
+    "fps": 97.79145148884739,
+    "meanMs": 10.225842696629213,
+    "p95Ms": 8.699999999999932,
+    "maxMs": 142,
+    "long16": 3,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_static",
+   "nodes": 35,
+   "stats": {
+    "n": 109,
+    "fps": 119.75390024170513,
+    "meanMs": 8.35045871559633,
+    "p95Ms": 8.600000000000023,
+    "maxMs": 8.700000000000045,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_full",
+   "nodes": 11,
+   "stats": {
+    "n": 103,
+    "fps": 114.22867916158367,
+    "meanMs": 8.754368932038835,
+    "p95Ms": 8.5,
+    "maxMs": 41.8,
+    "long16": 1,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_anim_noglass",
+   "nodes": 34,
+   "stats": {
+    "n": 106,
+    "fps": 116.50912288415037,
+    "meanMs": 8.583018867924528,
+    "p95Ms": 8.5,
+    "maxMs": 33.400000000000006,
+    "long16": 1,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_static_noglass",
+   "nodes": 34,
+   "stats": {
+    "n": 108,
+    "fps": 119.7737606742819,
+    "meanMs": 8.349074074074075,
+    "p95Ms": 8.5,
+    "maxMs": 8.600000000000023,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_full_noglass",
+   "nodes": 10,
+   "stats": {
+    "n": 107,
+    "fps": 117.55658097121513,
+    "meanMs": 8.506542056074766,
+    "p95Ms": 8.600000000000023,
+    "maxMs": 25,
+    "long16": 1,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "backdrop_full_static_glass",
+   "nodes": 11,
+   "stats": {
+    "n": 109,
+    "fps": 119.80655089030556,
+    "meanMs": 8.346788990825688,
+    "p95Ms": 8.5,
+    "maxMs": 8.800000000000011,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "bg_conic_transform",
+   "nodes": 10,
+   "stats": {
+    "n": 104,
+    "fps": 113.25274964608515,
+    "meanMs": 8.829807692307693,
+    "p95Ms": 8.5,
+    "maxMs": 58.39999999999999,
+    "long16": 1,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "bg_conic_paint",
+   "nodes": 10,
+   "stats": {
+    "n": 98,
+    "fps": 107.63316858868752,
+    "meanMs": 9.290816326530614,
+    "p95Ms": 16.399999999999977,
+    "maxMs": 58.5,
+    "long16": 3,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "filter_blur_anim",
+   "nodes": 11,
+   "stats": {
+    "n": 62,
+    "fps": 69.3978061338706,
+    "meanMs": 14.409677419354841,
+    "p95Ms": 33.5,
+    "maxMs": 83.4,
+    "long16": 15,
+    "long33": 4
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "list_full_2000",
+   "nodes": 8010,
+   "stats": {
+    "n": 85,
+    "fps": 110.69149628857926,
+    "meanMs": 9.034117647058823,
+    "p95Ms": 8.800000000000011,
+    "maxMs": 66.90000000000003,
+    "long16": 1,
+    "long33": 1
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  },
+  {
+   "name": "list_virtual_2000",
+   "nodes": 116,
+   "stats": {
+    "n": 107,
+    "fps": 119.76718155361542,
+    "meanMs": 8.349532710280373,
+    "p95Ms": 8.5,
+    "maxMs": 8.699999999999989,
+    "long16": 0,
+    "long33": 0
+   },
+   "errors": [],
+   "dpr": 1,
+   "size": [
+    960,
+    540
+   ],
+   "pageErrors": []
+  }
+ ],
+ "demo": {
+  "nodes": 620,
+  "perf": {
+   "fps": 33,
+   "nodes": 620,
+   "longFrames": 5
+  },
+  "title": "ULX Modern UI - 960x540 demo",
+  "pageErrors": [],
+  "screenshot": "demo/shots/browser-960x540.png"
+ },
+ "consoleErrors": []
+}

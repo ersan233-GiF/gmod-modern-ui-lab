@@ -1,0 +1,37 @@
+# GMod HTML 布局设计草案 — Git 忽略规则
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+*.swp
+*.swo
+*~
+.vscode/settings.json
+
+# GMod 运行时缓存
+garrysmod/cache/
+garrysmod/data/
+
+# VS Code 本地历史
+.history/
+
+# 构建产物
+dist/
+build/
+*.min.js
+*.min.css
+
+# 依赖
+node_modules/
+.venv/
+
+# 录制帧缓存（make_anim.py 临时产物）
+frames/
+
+# 临时文件
+*.tmp
+*.bak
+.scratch/

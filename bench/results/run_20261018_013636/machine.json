@@ -1,0 +1,11 @@
+{
+    "cpu":  "AMD Ryzen 7 H 255 W/ Radeon 780M",
+    "gpu":  "AMD Radeon 780M Graphics",
+    "gpu_driver":  "32.0.31041.1004",
+    "refresh_hz":  120,
+    "ram_gb":  15.3,
+    "os":  "Microsoft Windows 11 家庭版",
+    "os_version":  "10.0.26200",
+    "expected_resolution":  "2560x1600",
+    "launch_mode":  "borderless 2560x1600"
+}

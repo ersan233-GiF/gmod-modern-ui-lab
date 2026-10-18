@@ -1,0 +1,182 @@
+{
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "screenshots": {
+    "shell-dark": {
+      "file": "D:\\程序\\harness远程\\gmod-modern-ui-lab\\demo\\shots\\shell-dark.png",
+      "width": 960,
+      "height": 540
+    },
+    "shell-light": {
+      "file": "D:\\程序\\harness远程\\gmod-modern-ui-lab\\demo\\shots\\shell-light.png",
+      "width": 960,
+      "height": 540
+    },
+    "debug": {
+      "file": "D:\\程序\\harness远程\\gmod-modern-ui-lab\\demo\\shots\\debug.png",
+      "width": 960,
+      "height": 540
+    }
+  },
+  "geometry": {
+    "topbar": [
+      5,
+      5,
+      950,
+      30
+    ],
+    "sidebar": [
+      5,
+      40,
+      165,
+      405
+    ],
+    "infobar": [
+      175,
+      40,
+      780,
+      30
+    ],
+    "main": [
+      175,
+      75,
+      780,
+      425
+    ],
+    "usercard": [
+      5,
+      450,
+      165,
+      50
+    ],
+    "statusbar": [
+      5,
+      505,
+      950,
+      30
+    ]
+  },
+  "metrics": {
+    "dark": {
+      "perf": {
+        "fps": 15,
+        "nodes": 627,
+        "longFrames": 6
+      },
+      "ui": {
+        "fps": 15,
+        "nodes": 627,
+        "longFrames": 6,
+        "renderedRows": 13,
+        "pageRows": 50,
+        "totalRows": 1000,
+        "page": 1,
+        "pageSize": 50,
+        "animations": 0,
+        "dpr": 1
+      }
+    },
+    "light": {
+      "perf": {
+        "fps": 75,
+        "nodes": 620,
+        "longFrames": 3
+      },
+      "ui": {
+        "fps": 75,
+        "nodes": 620,
+        "longFrames": 3,
+        "renderedRows": 13,
+        "pageRows": 50,
+        "totalRows": 1000,
+        "page": 1,
+        "pageSize": 50,
+        "animations": 0,
+        "dpr": 1
+      }
+    },
+    "debug": {
+      "perf": {
+        "fps": 120,
+        "nodes": 620,
+        "longFrames": 6
+      },
+      "ui": {
+        "fps": 120,
+        "nodes": 620,
+        "longFrames": 6,
+        "renderedRows": 13,
+        "pageRows": 50,
+        "totalRows": 1000,
+        "page": 1,
+        "pageSize": 50,
+        "animations": 1,
+        "dpr": 1
+      },
+      "hud": {
+        "fps": "120",
+        "nodes": "620",
+        "animations": "1"
+      }
+    }
+  },
+  "checks": {
+    "documentOverflow": {
+      "scrollWidth": 960,
+      "scrollHeight": 540,
+      "innerWidth": 960,
+      "innerHeight": 540
+    },
+    "emptyState": {
+      "visible": true,
+      "renderedRows": 0
+    },
+    "pagination": {
+      "pageBefore": 1,
+      "after": {
+        "page": 2,
+        "pageRows": 50,
+        "rendered": 13
+      }
+    },
+    "nav": {
+      "active": "weapons",
+      "title": "武器管理",
+      "module": "weapons"
+    },
+    "switch": {
+      "onlyDisabled": true
+    },
+    "theme": {
+      "theme": "light",
+      "bodyBg": "rgb(233, 236, 241)",
+      "panelBg": "rgb(255, 255, 255)"
+    },
+    "debug": {
+      "hudVisible": true,
+      "dynBg": {
+        "bodyClass": true,
+        "checked": true
+      },
+      "glassBox": {
+        "x": 716,
+        "y": 350,
+        "width": 236,
+        "height": 150
+      },
+      "glassFilter": "blur(14px) saturate(1.15)"
+    },
+    "reducedMotion": {
+      "animationName": "region-in",
+      "animationDuration": "0.001s",
+      "transitionDuration": "0.001s"
+    }
+  },
+  "consoleErrors": [],
+  "requests": {
+    "total": 4,
+    "external": []
+  }
+}

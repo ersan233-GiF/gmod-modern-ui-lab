@@ -1,0 +1,1493 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=960, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>ULX Modern UI - 960x540 demo</title>
+<!--
+  GMod modern UI demo: candidate visual direction, pending owner sign-off.
+  Fixed 960x540 DHTML panel, no framework, no build step, no network, no ES modules.
+  Target runtime: Garry's Mod CEF Chromium 86.0.4240.198 (browser screenshots are newer).
+  Icon paths: Lucide (lucide.dev, ISC license), fetched from the lucide-static package.
+  Debug HUD: open this file with ?debug=1 to show FPS, DOM nodes and animation count.
+-->
+<style>
+/* ============================================================
+   Tokens - dark is default, light overrides every color variable
+   ============================================================ */
+:root {
+  color-scheme: dark;
+  --font: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  --bg: #0b0d10;
+  --panel: #12151a;
+  --surface: #161a21;
+  --surface-2: #1b2028;
+  --sunken: #0d0f13;
+  --border: rgba(255, 255, 255, .07);
+  --border-strong: rgba(255, 255, 255, .12);
+  --row-line: rgba(255, 255, 255, .045);
+  --shell-glow: rgba(124, 156, 255, .07);
+
+  --text: #e6e9ef;
+  --text-dim: #9aa3b2;
+  --text-faint: #6c7484;
+
+  --accent: #7c9cff;
+  --accent-strong: #9db4ff;
+  --accent-soft: rgba(124, 156, 255, .13);
+  --accent-border: rgba(124, 156, 255, .32);
+  --on-accent: #0b0d10;
+
+  --ok: #4ade80;
+  --ok-soft: rgba(74, 222, 128, .12);
+  --ok-border: rgba(74, 222, 128, .28);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, .12);
+  --warn-border: rgba(251, 191, 36, .30);
+  --danger: #f4707c;
+  --danger-soft: rgba(244, 112, 124, .12);
+  --danger-border: rgba(244, 112, 124, .32);
+
+  --hover: rgba(255, 255, 255, .05);
+  --active: rgba(255, 255, 255, .08);
+  --track: rgba(255, 255, 255, .09);
+  --seg-active: rgba(255, 255, 255, .09);
+  --focus: rgba(124, 156, 255, .38);
+  --scroll: rgba(255, 255, 255, .15);
+  --knob: #ffffff;
+
+  --shadow-1: 0 6px 16px rgba(0, 0, 0, .35);
+  --shadow-2: 0 14px 36px rgba(0, 0, 0, .50);
+  --glass-bg: rgba(18, 21, 26, .72);
+  --tooltip-bg: #1b2028;
+  --tooltip-fg: #e6e9ef;
+  --glow-a: rgba(124, 156, 255, .16);
+  --glow-b: rgba(110, 231, 183, .10);
+
+  --r-sm: 4px;
+  --r-md: 6px;
+  --r-lg: 8px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --dur-fast: 120ms;
+  --dur: 180ms;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #e9ecf1;
+  --panel: #ffffff;
+  --surface: #f5f6f9;
+  --surface-2: #eceff4;
+  --sunken: #fafbfc;
+  --border: rgba(17, 24, 39, .09);
+  --border-strong: rgba(17, 24, 39, .18);
+  --row-line: rgba(17, 24, 39, .055);
+  --shell-glow: rgba(76, 110, 245, .07);
+
+  --text: #1a1f29;
+  --text-dim: #5a6472;
+  --text-faint: #8a93a1;
+
+  --accent: #4c6ef5;
+  --accent-strong: #3b5bdb;
+  --accent-soft: rgba(76, 110, 245, .10);
+  --accent-border: rgba(76, 110, 245, .30);
+  --on-accent: #ffffff;
+
+  --ok: #15803d;
+  --ok-soft: rgba(21, 128, 61, .10);
+  --ok-border: rgba(21, 128, 61, .26);
+  --warn: #b45309;
+  --warn-soft: rgba(180, 83, 9, .10);
+  --warn-border: rgba(180, 83, 9, .28);
+  --danger: #d63a4a;
+  --danger-soft: rgba(214, 58, 74, .09);
+  --danger-border: rgba(214, 58, 74, .28);
+
+  --hover: rgba(17, 24, 39, .045);
+  --active: rgba(17, 24, 39, .07);
+  --track: rgba(17, 24, 39, .12);
+  --seg-active: rgba(17, 24, 39, .07);
+  --focus: rgba(76, 110, 245, .30);
+  --scroll: rgba(17, 24, 39, .20);
+  --knob: #ffffff;
+
+  --shadow-1: 0 6px 16px rgba(17, 24, 39, .10);
+  --shadow-2: 0 14px 36px rgba(17, 24, 39, .18);
+  --glass-bg: rgba(255, 255, 255, .68);
+  --tooltip-bg: #1a1f29;
+  --tooltip-fg: #f4f6f9;
+  --glow-a: rgba(76, 110, 245, .10);
+  --glow-b: rgba(16, 185, 129, .08);
+}
+
+/* ============================================================
+   Base
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 12px;
+  line-height: 1.4;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--text-faint); }
+.ta-r { text-align: right; }
+
+/* ============================================================
+   Icons (Lucide inline sprite)
+   ============================================================ */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.icon {
+  width: 16px; height: 16px; display: block; flex: 0 0 auto;
+  fill: none; stroke: currentColor; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.icon-12 { width: 12px; height: 12px; }
+.icon-13 { width: 13px; height: 13px; }
+.icon-14 { width: 14px; height: 14px; }
+.icon-16 { width: 16px; height: 16px; }
+.icon-24 { width: 24px; height: 24px; }
+
+/* ============================================================
+   Shell and fixed regions (owner layout spec, 5px gutters)
+   ============================================================ */
+#shell {
+  position: relative;
+  width: 960px;
+  height: 540px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(900px 420px at 76% -10%, var(--shell-glow), transparent 60%),
+    var(--bg);
+}
+/* Optional animated background: off by default, toggled from the settings popover. */
+#shell::before {
+  content: "";
+  position: absolute;
+  left: -15%; top: -15%;
+  width: 130%; height: 130%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  background:
+    radial-gradient(520px 360px at 18% 28%, var(--glow-a), transparent 62%),
+    radial-gradient(460px 340px at 82% 74%, var(--glow-b), transparent 62%);
+  transition: opacity 220ms var(--ease);
+}
+body.dyn-bg #shell::before {
+  opacity: 1;
+  animation: bg-drift 18s ease-in-out infinite alternate;
+}
+@keyframes bg-drift {
+  from { transform: translate3d(-1.2%, -0.8%, 0) scale(1); }
+  to   { transform: translate3d(1.2%, 0.8%, 0) scale(1.04); }
+}
+
+.region {
+  position: absolute;
+  z-index: 1;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  animation: region-in 200ms var(--ease) backwards;
+}
+@keyframes region-in {
+  from { opacity: 0; transform: translateY(4px); }
+}
+
+/* Exact coordinates from ultra-ulx-4x AGENTS.md layout spec. */
+#topbar    { left: 5px;   top: 5px;   width: 950px; height: 30px;  animation-delay: 0ms; z-index: 6; }
+#sidebar   { left: 5px;   top: 40px;  width: 165px; height: 405px; animation-delay: 20ms; }
+#infobar   { left: 175px; top: 40px;  width: 780px; height: 30px;  animation-delay: 40ms; }
+#main      { left: 175px; top: 75px;  width: 780px; height: 425px; animation-delay: 60ms; }
+#usercard  { left: 5px;   top: 450px; width: 165px; height: 50px;  animation-delay: 80ms; }
+#statusbar { left: 5px;   top: 505px; width: 950px; height: 30px;  animation-delay: 100ms; }
+
+/* ============================================================
+   Top bar
+   ============================================================ */
+#topbar { display: flex; align-items: center; gap: 10px; padding: 0 10px; }
+.brand { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.brand-mark {
+  width: 20px; height: 20px; border-radius: var(--r-sm);
+  background: var(--accent-soft); border: 1px solid var(--accent-border);
+  display: flex; align-items: center; justify-content: center; color: var(--accent);
+}
+.brand-name { font-size: 12.5px; font-weight: 600; letter-spacing: .01em; white-space: nowrap; }
+.brand-name .brand-sub { color: var(--text-dim); font-weight: 500; margin-left: 3px; font-size: 11.5px; }
+.topbar-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.topbar-sep { width: 1px; height: 14px; background: var(--border); }
+
+/* ============================================================
+   Badges, buttons, icon buttons
+   ============================================================ */
+.badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 17px; padding: 0 6px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface);
+  color: var(--text-dim); font-size: 10px; font-weight: 500;
+  line-height: 1; white-space: nowrap; letter-spacing: .01em;
+}
+.badge-xs { height: 15px; padding: 0 5px; font-size: 9.5px; }
+.badge-accent { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent-strong); }
+.badge-ok { background: var(--ok-soft); border-color: var(--ok-border); color: var(--ok); }
+.badge-warn { background: var(--warn-soft); border-color: var(--warn-border); color: var(--warn); }
+.badge-danger { background: var(--danger-soft); border-color: var(--danger-border); color: var(--danger); }
+.badge-muted { background: var(--surface); border-color: var(--border); color: var(--text-dim); }
+
+.btn {
+  height: 28px; display: inline-flex; align-items: center; justify-content: center;
+  gap: 6px; padding: 0 10px; border-radius: var(--r-md);
+  border: 1px solid transparent; background: transparent;
+  font-size: 11.5px; font-weight: 500; white-space: nowrap;
+  transition: transform var(--dur-fast) var(--ease);
+}
+.btn:active { transform: translateY(1px) scale(.985); }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { background: var(--accent-strong); }
+.btn-secondary { background: var(--surface); border-color: var(--border); color: var(--text); }
+.btn-secondary:hover { background: var(--surface-2); }
+.btn-danger-ghost { background: transparent; border-color: var(--danger-border); color: var(--danger); }
+.btn-danger-ghost:hover { background: var(--danger-soft); }
+.btn-sm { height: 24px; padding: 0 8px; font-size: 11px; }
+
+.icon-btn {
+  width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: var(--r-sm); border: 1px solid transparent;
+  background: transparent; color: var(--text-dim);
+  transition: transform var(--dur-fast) var(--ease);
+}
+.icon-btn:hover { background: var(--hover); color: var(--text); }
+.icon-btn:active { transform: scale(.92); }
+.icon-btn:disabled { opacity: .35; cursor: default; background: transparent; }
+.icon-btn-xs { width: 22px; height: 22px; }
+
+/* ============================================================
+   Tooltips (CSS only, above the trigger)
+   ============================================================ */
+[data-tip] { position: relative; }
+[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+  background: var(--tooltip-bg);
+  color: var(--tooltip-fg);
+  border: 1px solid var(--border-strong);
+  font-size: 10.5px; font-weight: 500; line-height: 1.4;
+  padding: 5px 8px; border-radius: var(--r-sm);
+  white-space: nowrap; pointer-events: none;
+  opacity: 0; z-index: 80;
+  box-shadow: var(--shadow-1);
+  transition: opacity var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+}
+[data-tip]:hover::after { opacity: 1; transform: translate(-50%, 0); }
+[data-tip].tip-up::after { top: auto; bottom: calc(100% + 6px); transform: translate(-50%, -4px); }
+[data-tip].tip-up:hover::after { transform: translate(-50%, 0); }
+[data-tip].tip-right::after { left: auto; right: 0; transform: translateY(4px); }
+[data-tip].tip-right:hover::after { transform: translateY(0); }
+
+/* ============================================================
+   Sidebar
+   ============================================================ */
+#sidebar { display: flex; flex-direction: column; padding: 10px; }
+.search-box {
+  position: relative; display: flex; align-items: center; gap: 6px;
+  height: 28px; padding: 0 8px; color: var(--text-faint);
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md);
+}
+.search-box:focus-within { border-color: var(--accent-border); box-shadow: 0 0 0 2px var(--focus); }
+.search-box input {
+  flex: 1; min-width: 0; height: 100%; padding: 0;
+  background: transparent; border: 0; outline: none;
+  color: var(--text); font-size: 11.5px;
+}
+.search-box input::placeholder { color: var(--text-faint); }
+.search-box kbd {
+  font-family: var(--mono); font-size: 9px; line-height: 14px;
+  height: 14px; padding: 0 4px; border-radius: 3px;
+  border: 1px solid var(--border); background: var(--panel); color: var(--text-faint);
+}
+.nav-label {
+  margin: 10px 0 5px; font-size: 10px; font-weight: 600;
+  letter-spacing: .08em; color: var(--text-faint);
+}
+.nav { display: flex; flex-direction: column; gap: 2px; }
+.nav-item {
+  position: relative; display: flex; align-items: center; gap: 8px;
+  width: 100%; height: 33px; padding: 0 8px;
+  border: 0; border-radius: var(--r-md); background: transparent;
+  color: var(--text-dim); font-size: 12px; font-weight: 500; text-align: left;
+  overflow: hidden;
+  transition: transform var(--dur-fast) var(--ease);
+}
+.nav-item:hover { background: var(--hover); color: var(--text); }
+.nav-item:active { transform: scale(.99); }
+.nav-item .icon { color: var(--text-faint); }
+.nav-item.active { background: var(--accent-soft); color: var(--text); }
+.nav-item.active .icon { color: var(--accent); }
+.nav-item.active::before {
+  content: ""; position: absolute; left: 0; top: 8px; bottom: 8px;
+  width: 2px; border-radius: 2px; background: var(--accent);
+}
+.nav-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nav-badge {
+  margin-left: auto; height: 16px; min-width: 22px; padding: 0 5px;
+  border-radius: 999px; background: var(--surface); color: var(--text-faint);
+  font-family: var(--mono); font-size: 9.5px; line-height: 16px; text-align: center;
+}
+.nav-item.active .nav-badge { background: var(--accent-soft); color: var(--accent); }
+/* One-shot highlight sweep on nav activation. Transform and opacity only. */
+.sweep {
+  position: absolute; top: 0; bottom: 0; left: 0; width: 55%;
+  pointer-events: none; opacity: 0;
+  background: linear-gradient(90deg, transparent, var(--accent-soft), transparent);
+  transform: translateX(-120%) skewX(-14deg);
+}
+.nav-item.sweeping .sweep { animation: sweep 520ms var(--ease); }
+@keyframes sweep {
+  0%   { opacity: 0; transform: translateX(-120%) skewX(-14deg); }
+  25%  { opacity: 1; }
+  100% { opacity: 0; transform: translateX(320%) skewX(-14deg); }
+}
+.nav-empty { padding: 6px 8px; font-size: 10.5px; color: var(--text-faint); }
+.sidebar-foot {
+  margin-top: auto; display: flex; flex-direction: column; gap: 5px;
+  padding-top: 10px; border-top: 1px solid var(--border);
+}
+.storage-row { display: flex; justify-content: space-between; font-size: 10px; color: var(--text-faint); }
+.storage-bar { height: 3px; border-radius: 2px; background: var(--track); overflow: hidden; }
+.storage-bar i { display: block; width: 68%; height: 100%; background: var(--accent); border-radius: 2px; }
+.storage-note { font-size: 9.5px; color: var(--text-faint); }
+
+/* ============================================================
+   Info bar (main panel header strip)
+   ============================================================ */
+#infobar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 10px; }
+.crumbs { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--text-dim); font-size: 11.5px; }
+.crumbs .icon { color: var(--text-faint); }
+.crumb { white-space: nowrap; }
+.crumb-active { color: var(--text); font-weight: 500; }
+.crumb-sep { color: var(--text-faint); }
+.infobar-right { display: flex; align-items: center; gap: 10px; }
+.sync { font-size: 10.5px; color: var(--text-faint); }
+
+/* ============================================================
+   Main panel: title row, toolbar, table, footer
+   ============================================================ */
+#main { display: flex; flex-direction: column; padding: 10px; gap: 10px; }
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex: 0 0 auto; }
+.page-title { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.page-title h1 { margin: 0; font-size: 16px; line-height: 20px; font-weight: 600; letter-spacing: .01em; }
+.page-sub { margin: 0; font-size: 10.5px; line-height: 14px; color: var(--text-faint); }
+.page-actions { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+
+.toolbar { display: flex; align-items: center; gap: 8px; height: 32px; flex: 0 0 auto; }
+.field {
+  position: relative; display: inline-flex; align-items: center;
+  height: 28px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--r-md); color: var(--text-faint);
+}
+.field:focus-within { border-color: var(--accent-border); box-shadow: 0 0 0 2px var(--focus); }
+.field .icon { position: absolute; left: 8px; pointer-events: none; }
+.field input {
+  width: 100%; height: 100%; padding: 0 8px 0 28px;
+  background: transparent; border: 0; outline: none;
+  color: var(--text); font-size: 11.5px;
+}
+.field input::placeholder { color: var(--text-faint); }
+.field-search { width: 220px; }
+
+.select-wrap { position: relative; display: inline-flex; align-items: center; height: 28px; }
+.select-wrap select {
+  height: 100%; max-width: 170px; padding: 0 24px 0 8px;
+  appearance: none; -webkit-appearance: none;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-md); color: var(--text);
+  font-size: 11.5px; outline: none; cursor: pointer;
+}
+.select-wrap select:focus { border-color: var(--accent-border); }
+.select-wrap .icon { position: absolute; right: 7px; color: var(--text-faint); pointer-events: none; }
+.select-sm { height: 22px; }
+.select-sm select { height: 22px; padding: 0 21px 0 6px; font-size: 10.5px; }
+.select-sm .icon { right: 5px; width: 11px; height: 11px; }
+
+.switch-row {
+  display: inline-flex; align-items: center; gap: 6px; height: 28px;
+  cursor: pointer; user-select: none; white-space: nowrap;
+  font-size: 11.5px; color: var(--text-dim);
+}
+.switch-input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.switch {
+  position: relative; width: 26px; height: 15px; flex: 0 0 auto;
+  border-radius: 999px; border: 1px solid var(--border);
+  background: var(--track); overflow: hidden;
+}
+.switch::before {
+  content: ""; position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+  background: var(--accent); opacity: 0; transition: opacity var(--dur-fast) var(--ease);
+}
+.switch::after {
+  content: ""; position: absolute; left: 1px; top: 1px;
+  width: 11px; height: 11px; border-radius: 50%;
+  background: var(--text-faint);
+  transform: translateX(0);
+  transition: transform 140ms var(--ease);
+}
+.switch-input:checked + .switch::before { opacity: 1; }
+.switch-input:checked + .switch::after { transform: translateX(11px); background: var(--knob); }
+.switch-input:focus + .switch { box-shadow: 0 0 0 2px var(--focus); }
+
+.toolbar-spacer { flex: 1; }
+.render-count { font-size: 10px; color: var(--text-faint); white-space: nowrap; }
+
+/* ---- table card ---- */
+.table-card {
+  position: relative; flex: 1 1 auto; min-height: 0;
+  display: flex; flex-direction: column;
+  background: var(--sunken); border: 1px solid var(--border); border-radius: var(--r-lg);
+  overflow: hidden;
+}
+.thead {
+  flex: 0 0 auto; display: grid;
+  grid-template-columns: minmax(0, 1fr) 88px 56px 92px 100px 56px;
+  column-gap: 8px; align-items: center;
+  height: 26px; padding: 0 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 10px; font-weight: 600; letter-spacing: .04em; color: var(--text-faint);
+}
+.tbody { position: relative; flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; }
+.vbody { position: relative; width: 100%; }
+.vrow {
+  position: absolute; left: 0; right: 0; top: 0; height: 28px;
+  display: grid; grid-template-columns: minmax(0, 1fr) 88px 56px 92px 100px 56px;
+  column-gap: 8px; align-items: center; padding: 0 10px;
+  border-bottom: 1px solid var(--row-line);
+}
+.vrow:hover { background: var(--hover); }
+.vrow.selected { background: var(--accent-soft); }
+.cell { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11.5px; color: var(--text-dim); }
+.cell-name { display: flex; align-items: center; gap: 6px; }
+.row-ico {
+  width: 18px; height: 18px; border-radius: var(--r-sm); flex: 0 0 auto;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--surface); border: 1px solid var(--border); color: var(--accent);
+}
+.row-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; color: var(--text); }
+.row-id { flex: 0 0 auto; font-size: 9.5px; color: var(--text-faint); }
+.cell-qty { text-align: right; font-size: 11px; }
+.cell-status { display: flex; align-items: center; }
+.cell-time { font-size: 10.5px; color: var(--text-faint); }
+.cell-actions { display: flex; justify-content: flex-end; gap: 2px; }
+.tbody::-webkit-scrollbar { width: 6px; }
+.tbody::-webkit-scrollbar-track { background: transparent; }
+.tbody::-webkit-scrollbar-thumb { background: var(--scroll); border-radius: 3px; }
+
+/* ---- empty state (search returns zero rows) ---- */
+.empty {
+  position: absolute; left: 0; right: 0; top: 26px; bottom: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; text-align: center; color: var(--text-faint); background: var(--sunken);
+}
+.empty .icon { color: var(--text-faint); }
+.empty-title { margin: 0; font-size: 12px; font-weight: 500; color: var(--text-dim); }
+.empty-sub { margin: 0 0 4px; font-size: 10.5px; color: var(--text-faint); }
+
+/* ---- table footer / pagination ---- */
+.table-foot {
+  flex: 0 0 auto; display: flex; align-items: center; gap: 8px;
+  height: 24px; font-size: 10.5px; color: var(--text-faint);
+}
+.foot-spacer { flex: 1; }
+.foot-label { font-size: 10.5px; color: var(--text-faint); }
+.page-btn { width: 22px; height: 22px; }
+.page-now { font-size: 10.5px; color: var(--text-dim); white-space: nowrap; }
+
+/* ============================================================
+   User card
+   ============================================================ */
+#usercard { display: flex; align-items: center; gap: 8px; padding: 0 8px; }
+.avatar {
+  width: 28px; height: 28px; border-radius: 50%; flex: 0 0 auto;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--accent-soft); border: 1px solid var(--accent-border);
+  color: var(--accent); font-size: 12px; font-weight: 600;
+}
+.user-meta { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.user-name { font-size: 11.5px; font-weight: 600; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.user-sub { display: flex; align-items: center; gap: 4px; font-size: 10px; color: var(--text-faint); white-space: nowrap; }
+.dot { width: 5px; height: 5px; border-radius: 50%; background: var(--ok); flex: 0 0 auto; }
+.dot-warn { background: var(--warn); }
+
+/* ============================================================
+   Status bar
+   ============================================================ */
+#statusbar {
+  display: flex; align-items: center; gap: 10px; padding: 0 10px;
+  font-size: 10.5px; color: var(--text-dim);
+}
+.status-item { display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+.status-item b { font-weight: 600; color: var(--text); }
+.status-item .icon { color: var(--text-faint); }
+.status-sep { width: 1px; height: 12px; background: var(--border); flex: 0 0 auto; }
+.status-spacer { flex: 1; }
+.status-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  height: 22px; padding: 0 8px; border-radius: var(--r-sm);
+  border: 1px solid var(--border); background: var(--surface);
+  color: var(--text-dim); font-size: 10.5px;
+}
+.status-btn:hover { background: var(--surface-2); color: var(--text); }
+.status-btn .icon { color: var(--accent); }
+
+/* ============================================================
+   Popovers (settings, server snapshot)
+   ============================================================ */
+.popover {
+  position: absolute; z-index: 70;
+  background: var(--panel); border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg); box-shadow: var(--shadow-2);
+  visibility: hidden; opacity: 0; transform: translateY(4px);
+  transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease), visibility 0s linear var(--dur);
+  pointer-events: none;
+}
+.popover.show {
+  visibility: visible; opacity: 1; transform: translateY(0);
+  transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease), visibility 0s linear 0s;
+  pointer-events: auto;
+}
+#settings-popover {
+  left: 5px; bottom: 95px; width: 240px; padding: 10px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.pop-head { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; font-weight: 600; color: var(--text); }
+.pop-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 11px; color: var(--text-dim); }
+.pop-k { white-space: nowrap; }
+.pop-note { margin: 0; font-size: 10px; line-height: 1.5; color: var(--text-faint); }
+.pop-foot { padding-top: 6px; border-top: 1px solid var(--border); font-size: 9.5px; color: var(--text-faint); }
+.seg { display: inline-flex; gap: 2px; padding: 2px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); }
+.seg-btn { height: 22px; padding: 0 8px; border: 0; border-radius: var(--r-sm); background: transparent; color: var(--text-dim); font-size: 10.5px; font-weight: 500; }
+.seg-btn.active { background: var(--seg-active); color: var(--text); }
+
+/* Small frosted card: 236x150, the only backdrop-filter surface in this demo. */
+#server-popover {
+  right: 8px; bottom: 40px; width: 236px; height: 150px; padding: 10px;
+  display: flex; flex-direction: column; gap: 6px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px) saturate(1.15);
+}
+.glass-head { flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; height: 20px; }
+.glass-title { display: flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; color: var(--text); }
+.glass-title .icon { color: var(--accent); }
+.glass-body { flex: 1; display: flex; align-items: center; gap: 10px; min-height: 0; }
+.glass-stats { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.glass-row { display: flex; align-items: center; justify-content: space-between; font-size: 10px; color: var(--text-dim); }
+.glass-v { font-family: var(--mono); color: var(--text); }
+.gauge {
+  width: 52px; height: 52px; border-radius: 50%; flex: 0 0 auto;
+  display: flex; align-items: center; justify-content: center;
+  background: conic-gradient(var(--accent) 0 62%, var(--track) 62% 100%);
+}
+.gauge-inner {
+  width: 40px; height: 40px; border-radius: 50%; background: var(--panel);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1;
+}
+.gauge-inner b { font-size: 11px; color: var(--text); }
+.gauge-inner span { font-size: 8px; letter-spacing: .06em; color: var(--text-faint); }
+.glass-foot { flex: 0 0 auto; font-family: var(--mono); font-size: 8.5px; color: var(--text-faint); }
+
+/* ============================================================
+   Toasts
+   ============================================================ */
+.toast-stack {
+  position: absolute; left: 50%; bottom: 40px; z-index: 90;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  pointer-events: none;
+}
+.toast {
+  display: flex; align-items: center; gap: 7px;
+  min-width: 190px; max-width: 300px; padding: 8px 10px;
+  border-radius: var(--r-md); border: 1px solid var(--border-strong);
+  background: var(--panel); box-shadow: var(--shadow-2);
+  font-size: 11.5px; color: var(--text); pointer-events: auto;
+  opacity: 0; transform: translateY(8px);
+  transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+.toast.in { opacity: 1; transform: translateY(0); }
+.toast.out { opacity: 0; transform: translateY(6px); }
+.toast .icon { color: var(--ok); }
+.toast-danger { border-color: var(--danger-border); }
+.toast-danger .icon { color: var(--danger); }
+.toast-warn .icon { color: var(--warn); }
+.toast-msg { flex: 1; min-width: 0; }
+.toast-x { width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 3px; background: transparent; color: var(--text-faint); }
+.toast-x:hover { background: var(--hover); color: var(--text); }
+
+/* ============================================================
+   Debug HUD (?debug=1)
+   ============================================================ */
+.debug-hud {
+  position: absolute; right: 8px; top: 40px; z-index: 85; width: 178px; padding: 8px;
+  display: flex; flex-direction: column; gap: 3px;
+  border-radius: var(--r-md); border: 1px solid rgba(255, 255, 255, .16);
+  background: #0b0d10; box-shadow: var(--shadow-2);
+  font-family: var(--mono); font-size: 9.5px; color: #c9d1e0;
+}
+.dh-title { display: flex; justify-content: space-between; margin-bottom: 2px; font-size: 10px; font-weight: 600; color: #ffffff; }
+.dh-title span { font-weight: 400; color: #7c9cff; }
+.dh-row { display: flex; justify-content: space-between; gap: 8px; }
+.dh-row b { font-weight: 600; color: #ffffff; }
+.dh-note { margin-top: 3px; padding-top: 3px; border-top: 1px solid rgba(255, 255, 255, .14); font-size: 8.5px; line-height: 1.4; color: #8b94a7; }
+
+/* ============================================================
+   Reduced motion: every animation and transition collapses
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Lucide icon sprite. Paths are inlined so the panel needs no network. -->
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+  <symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
+  <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M4.929 4.929 19.07 19.071"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></symbol>
+  <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"/></symbol>
+  <symbol id="i-more-horizontal" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol>
+  <symbol id="i-trash-2" viewBox="0 0 24 24"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="m12 5 7 7-7 7"/><path d="M5 12h14"/></symbol>
+</svg>
+
+<div id="shell">
+
+  <!-- Top bar: brand, environment badge, theme switch -->
+  <header class="region" id="topbar">
+    <div class="brand">
+      <span class="brand-mark"><svg class="icon icon-14" aria-hidden="true"><use href="#i-zap"></use></svg></span>
+      <span class="brand-name">ULX <span class="brand-sub">Modern UI</span></span>
+      <span class="badge badge-accent badge-xs">demo</span>
+    </div>
+    <div class="topbar-right">
+      <span class="badge badge-muted" data-tip="目标运行环境: GMod CEF Chromium 86.0.4240.198">CEF 86 target</span>
+      <span class="topbar-sep"></span>
+      <button class="icon-btn tip-right" id="theme-toggle" type="button" data-tip="切换到浅色主题" aria-label="切换主题">
+        <svg class="icon icon-14" aria-hidden="true"><use id="theme-icon" href="#i-sun"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Sidebar: search, seven navigation items, storage footer -->
+  <aside class="region" id="sidebar">
+    <label class="search-box">
+      <svg class="icon icon-13" aria-hidden="true"><use href="#i-search"></use></svg>
+      <input id="nav-search" type="text" placeholder="搜索模块 / 命令" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+    <div class="nav-label">导航</div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" type="button" data-module="items" data-name="道具 道具管理 items">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-package"></use></svg>
+        <span class="nav-text">道具</span>
+        <span class="nav-badge">1000</span>
+      </button>
+      <button class="nav-item" type="button" data-module="weapons" data-name="武器 武器管理 weapons">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-crosshair"></use></svg>
+        <span class="nav-text">武器</span>
+        <span class="nav-badge">128</span>
+      </button>
+      <button class="nav-item" type="button" data-module="maps" data-name="地图 地图管理 maps">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-map"></use></svg>
+        <span class="nav-text">地图</span>
+        <span class="nav-badge">12</span>
+      </button>
+      <button class="nav-item" type="button" data-module="perms" data-name="权限 权限组 perms">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-shield"></use></svg>
+        <span class="nav-text">权限</span>
+        <span class="nav-badge">7</span>
+      </button>
+      <button class="nav-item" type="button" data-module="bans" data-name="封禁 封禁记录 bans">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-ban"></use></svg>
+        <span class="nav-text">封禁</span>
+        <span class="nav-badge">3</span>
+      </button>
+      <button class="nav-item" type="button" data-module="commands" data-name="命令 命令面板 commands">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-terminal"></use></svg>
+        <span class="nav-text">命令</span>
+        <span class="nav-badge">46</span>
+      </button>
+      <button class="nav-item" type="button" data-module="logs" data-name="日志 操作日志 logs">
+        <span class="sweep"></span>
+        <svg class="icon icon-16" aria-hidden="true"><use href="#i-file-text"></use></svg>
+        <span class="nav-text">日志</span>
+        <span class="nav-badge">2048</span>
+      </button>
+    </nav>
+    <div class="nav-empty" id="nav-empty" hidden>无匹配模块</div>
+    <div class="sidebar-foot">
+      <div class="storage-row"><span>本地快照</span><span class="mono">1,000 rows</span></div>
+      <div class="storage-bar"><i></i></div>
+      <div class="storage-note">v0.9.4 - 无网络依赖</div>
+    </div>
+  </aside>
+
+  <!-- Main panel info bar: breadcrumb, mock badge, live snapshot time -->
+  <div class="region" id="infobar">
+    <div class="crumbs">
+      <svg class="icon icon-13" aria-hidden="true"><use href="#i-server"></use></svg>
+      <span class="crumb">服务器</span>
+      <svg class="icon icon-12 crumb-sep" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+      <span class="crumb crumb-active" id="crumb-current">道具管理</span>
+    </div>
+    <div class="infobar-right">
+      <span class="badge badge-muted badge-xs">视觉候选 - 待机主拍板</span>
+      <span class="badge badge-muted badge-xs">mock 数据 - 不连接游戏</span>
+      <span class="sync mono" id="sync-time">快照 00:00:00</span>
+    </div>
+  </div>
+
+  <!-- Main panel: title row, toolbar, virtualized table, pagination -->
+  <main class="region" id="main">
+    <div class="page-head">
+      <div class="page-title">
+        <h1 id="page-title">道具管理</h1>
+        <p class="page-sub" id="page-sub">筛选 1000 / 1000 条 - 仅渲染可视行</p>
+      </div>
+      <div class="page-actions">
+        <button class="btn btn-danger-ghost" id="btn-danger" type="button" data-tip="批量禁用所选条目 (mock)">
+          <svg class="icon icon-14" aria-hidden="true"><use href="#i-trash-2"></use></svg>批量禁用
+        </button>
+        <button class="btn btn-secondary" id="btn-refresh" type="button" data-tip="重新拉取快照 (mock)">
+          <svg class="icon icon-14" aria-hidden="true"><use href="#i-refresh-cw"></use></svg>刷新
+        </button>
+        <button class="btn btn-primary" id="btn-primary" type="button">
+          <svg class="icon icon-14" aria-hidden="true"><use href="#i-plus"></use></svg>新增道具
+        </button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <label class="field field-search">
+        <svg class="icon icon-14" aria-hidden="true"><use href="#i-search"></use></svg>
+        <input id="table-search" type="text" placeholder="按名称或 ID 筛选" autocomplete="off">
+      </label>
+      <label class="select-wrap">
+        <select id="filter-cat"><option value="all">全部分类</option></select>
+        <svg class="icon icon-12" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+      </label>
+      <label class="switch-row">
+        <input type="checkbox" id="only-disabled" class="switch-input">
+        <span class="switch"></span>
+        <span>仅看禁用</span>
+      </label>
+      <span class="toolbar-spacer"></span>
+      <span class="render-count mono" id="render-count">渲染 0 / 0</span>
+      <button class="icon-btn tip-right" id="btn-columns" type="button" data-tip="列设置 (mock)" aria-label="列设置">
+        <svg class="icon icon-14" aria-hidden="true"><use href="#i-filter"></use></svg>
+      </button>
+    </div>
+
+    <div class="table-card">
+      <div class="thead">
+        <span>名称</span><span>分类</span><span class="ta-r">数量</span><span>状态</span><span>更新时间</span><span class="ta-r">操作</span>
+      </div>
+      <div class="tbody" id="tbody"><div class="vbody" id="vbody"></div></div>
+      <div class="empty" id="empty" hidden>
+        <svg class="icon icon-24" aria-hidden="true"><use href="#i-database"></use></svg>
+        <p class="empty-title">没有匹配的记录</p>
+        <p class="empty-sub">调整筛选条件，或清空后重新搜索</p>
+        <button class="btn btn-secondary btn-sm" id="btn-clear-filter" type="button">清除筛选</button>
+      </div>
+    </div>
+
+    <div class="table-foot">
+      <span id="foot-count">共 0 条 - 第 1 / 1 页</span>
+      <span class="foot-spacer"></span>
+      <span class="foot-label">每页</span>
+      <label class="select-wrap select-sm">
+        <select id="page-size"><option value="20">20</option><option value="50" selected>50</option><option value="100">100</option></select>
+        <svg class="icon icon-12" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+      </label>
+      <button class="icon-btn page-btn" id="prev-page" type="button" aria-label="上一页">
+        <svg class="icon icon-13" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+      </button>
+      <span class="page-now mono" id="page-now">1 / 20</span>
+      <button class="icon-btn page-btn" id="next-page" type="button" aria-label="下一页">
+        <svg class="icon icon-13" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+      </button>
+    </div>
+  </main>
+
+  <!-- User card: settings anchor lives here (bottom left) -->
+  <section class="region" id="usercard">
+    <span class="avatar">P</span>
+    <div class="user-meta">
+      <div class="user-name">PlayerOne</div>
+      <div class="user-sub"><span class="dot"></span>超级管理员</div>
+    </div>
+    <button class="icon-btn icon-btn-xs" id="settings-btn" type="button" data-tip="外观与性能" aria-label="外观与性能设置">
+      <svg class="icon icon-14" aria-hidden="true"><use href="#i-settings"></use></svg>
+    </button>
+  </section>
+
+  <!-- Status bar: online, map, latency, FPS, snapshot anchor, clock -->
+  <footer class="region" id="statusbar">
+    <span class="status-item"><span class="dot"></span>在线 <b id="stat-online">128</b><span class="muted">/128</span></span>
+    <span class="status-sep"></span>
+    <span class="status-item"><svg class="icon icon-13" aria-hidden="true"><use href="#i-map"></use></svg><span class="mono">gm_construct</span></span>
+    <span class="status-sep"></span>
+    <span class="status-item"><svg class="icon icon-13" aria-hidden="true"><use href="#i-wifi"></use></svg>延迟 <b class="mono" id="stat-ping">23</b> ms</span>
+    <span class="status-sep"></span>
+    <span class="status-spacer"></span>
+    <button class="status-btn tip-up" id="server-btn" type="button" data-tip="服务器快照与开销">
+      <svg class="icon icon-13" aria-hidden="true"><use href="#i-server"></use></svg>服务器快照
+    </button>
+    <span class="status-sep"></span>
+    <span class="status-item mono muted">CEF 86 target</span>
+    <span class="status-sep"></span>
+    <span class="status-item"><svg class="icon icon-13" aria-hidden="true"><use href="#i-clock"></use></svg><span class="mono" id="clock">00:00:00</span></span>
+  </footer>
+
+  <!-- Settings popover: theme segment and animated background switch -->
+  <div class="popover" id="settings-popover">
+    <div class="pop-head"><span>外观与性能</span><span class="badge badge-muted badge-xs">即时生效</span></div>
+    <div class="pop-row">
+      <span class="pop-k">主题</span>
+      <div class="seg" id="theme-seg">
+        <button class="seg-btn active" type="button" data-theme-set="dark">深色</button>
+        <button class="seg-btn" type="button" data-theme-set="light">浅色</button>
+      </div>
+    </div>
+    <div class="pop-row">
+      <span class="pop-k">动态背景</span>
+      <label class="switch-row">
+        <input type="checkbox" id="dyn-bg-toggle" class="switch-input">
+        <span class="switch"></span>
+      </label>
+    </div>
+    <p class="pop-note">默认关闭。全屏渐变位移动画会新增合成层与重绘成本；CEF 86 游戏内成本未验证。</p>
+    <div class="pop-foot">prefers-reduced-motion 开启时动效自动停用</div>
+  </div>
+
+  <!-- Small frosted card, 236x150, the only backdrop-filter surface -->
+  <div class="popover" id="server-popover">
+    <div class="glass-head">
+      <span class="glass-title"><svg class="icon icon-14" aria-hidden="true"><use href="#i-server"></use></svg>服务器快照</span>
+      <button class="icon-btn icon-btn-xs" id="server-close" type="button" aria-label="关闭">
+        <svg class="icon icon-12" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+    </div>
+    <div class="glass-body">
+      <div class="glass-stats">
+        <div class="glass-row"><span>在线</span><span class="glass-v">128 / 128</span></div>
+        <div class="glass-row"><span>Tick</span><span class="glass-v">66.7 ms</span></div>
+        <div class="glass-row"><span>内存</span><span class="glass-v">214 MB</span></div>
+        <div class="glass-row"><span>网络</span><span class="glass-v">1.2 MB/s</span></div>
+      </div>
+      <div class="gauge"><div class="gauge-inner"><b>62%</b><span>CPU</span></div></div>
+    </div>
+    <div class="glass-foot">backdrop-filter: blur(14px) - 236x150 - 未游戏内验证</div>
+  </div>
+
+  <!-- Debug HUD, rendered only with ?debug=1 -->
+  <aside class="debug-hud" id="debug-hud" hidden>
+    <div class="dh-title">DEBUG <span>?debug=1</span></div>
+    <div class="dh-row"><span>fps</span><b id="dh-fps">0</b></div>
+    <div class="dh-row"><span>dom nodes</span><b id="dh-nodes">0</b></div>
+    <div class="dh-row"><span>animations</span><b id="dh-anim">0</b></div>
+    <div class="dh-row"><span>long frames</span><b id="dh-long">0</b></div>
+    <div class="dh-row"><span>dpr</span><b id="dh-dpr">1</b></div>
+    <div class="dh-row"><span>viewport</span><b id="dh-vp">960x540</b></div>
+    <div class="dh-note">rAF sampler runs always so window.__perf is populated; HUD only in debug.</div>
+  </aside>
+
+  <div class="toast-stack" id="toast-stack"></div>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function pad(n, width) { var s = String(n); while (s.length < width) { s = '0' + s; } return s; }
+  function clamp(n, min, max) { return n < min ? min : (n > max ? max : n); }
+
+  var DEBUG = /[?&]debug=1(?:&|$)/.test(window.location.search);
+
+  // ---------------------------------------------------------------
+  // Perf sampler. Always on so window.__perf has numbers for the
+  // screenshot script; the HUD itself is created only for ?debug=1.
+  // ---------------------------------------------------------------
+  var perf = { fps: 0, nodes: 0, longFrames: 0 };
+  window.__perf = perf;
+  (function startSampler() {
+    var frames = 0;
+    var last = performance.now();
+    var windowStart = last;
+    var longFrames = 0;
+    function tick(now) {
+      var dt = now - last;
+      last = now;
+      if (dt > 50) { longFrames += 1; }
+      frames += 1;
+      if (now - windowStart >= 1000) {
+        perf.fps = Math.round(frames * 1000 / (now - windowStart));
+        perf.longFrames = longFrames;
+        frames = 0;
+        windowStart = now;
+      }
+      window.requestAnimationFrame(tick);
+    }
+    window.requestAnimationFrame(tick);
+  })();
+  function sampleNodes() { perf.nodes = document.getElementsByTagName('*').length; }
+  sampleNodes();
+  window.setInterval(sampleNodes, 500);
+
+  // ---------------------------------------------------------------
+  // Mock data model. Seven modules, 1000 deterministic rows each.
+  // ---------------------------------------------------------------
+  var ROW_H = 28;
+  var MODULES = [
+    {
+      id: 'items', label: '道具', title: '道具管理', icon: 'package', seed: 101, prefix: 'ITM',
+      nouns: ['医疗包', '护甲板', '传送器', '弹药箱', '夜视仪', '无人机', '修理工具', '能量核心', '隐身斗篷', '陷阱'],
+      cats: ['消耗品', '装备', '工具', '实体']
+    },
+    {
+      id: 'weapons', label: '武器', title: '武器管理', icon: 'crosshair', seed: 202, prefix: 'WPN',
+      nouns: ['AK-47', 'M4A1', 'AWP', 'MP5', '沙鹰', '霰弹枪', '火箭筒', '匕首', '电磁步枪', '榴弹发射器'],
+      cats: ['突击步枪', '狙击枪', '冲锋枪', '手枪', '近战']
+    },
+    {
+      id: 'maps', label: '地图', title: '地图管理', icon: 'map', seed: 303, prefix: 'MAP',
+      nouns: ['gm_construct', 'gm_flatgrass', 'ttt_minecraft', 'rp_downtown', 'gm_forest', 'cs_office', 'de_dust2', 'gm_waterworld', 'ph_highrise', 'gm_skyscraper'],
+      cats: ['沙盒', '角色扮演', '竞技', '恐怖']
+    },
+    {
+      id: 'perms', label: '权限', title: '权限组', icon: 'shield', seed: 404, prefix: 'GRP',
+      nouns: ['超级管理员', '管理员', '导师', 'VIP', '赞助者', '观察员', '普通玩家'],
+      cats: ['系统', '自定义']
+    },
+    {
+      id: 'bans', label: '封禁', title: '封禁记录', icon: 'ban', seed: 505, prefix: 'BAN',
+      nouns: ['玩家 1024', '玩家 2048', '玩家 4096', '玩家 8192', '玩家 1337', '玩家 7001'],
+      cats: ['永久', '临时', '申诉中']
+    },
+    {
+      id: 'commands', label: '命令', title: '命令面板', icon: 'terminal', seed: 606, prefix: 'CMD',
+      nouns: ['ulx kick', 'ulx ban', 'ulx adduser', 'ulx god', 'ulx slay', 'ulx tp', 'ulx give', 'ulx map', 'ulx cexec', 'ulx who'],
+      cats: ['管理', '玩家', '服务器']
+    },
+    {
+      id: 'logs', label: '日志', title: '操作日志', icon: 'file-text', seed: 707, prefix: 'LOG',
+      nouns: ['登录', '踢出', '封禁', '权限变更', '道具生成', '地图切换', '命令执行', '聊天过滤'],
+      cats: ['安全', '管理', '系统']
+    }
+  ];
+  var MODULE_BY_ID = {};
+  for (var mi = 0; mi < MODULES.length; mi++) { MODULE_BY_ID[MODULES[mi].id] = MODULES[mi]; }
+
+  var DATA = {};
+  function makeRng(seed) {
+    var s = seed >>> 0;
+    return function () {
+      s = (s * 1664525 + 1013904223) >>> 0;
+      return s / 4294967296;
+    };
+  }
+  function buildRows(mod) {
+    var rng = makeRng(mod.seed);
+    var statusPool = [
+      { k: 'ok', t: '启用' }, { k: 'ok', t: '启用' }, { k: 'ok', t: '启用' },
+      { k: 'danger', t: '禁用' }, { k: 'warn', t: '审查中' }
+    ];
+    var rows = [];
+    for (var i = 0; i < 1000; i++) {
+      var noun = mod.nouns[Math.floor(rng() * mod.nouns.length)];
+      var cat = mod.cats[Math.floor(rng() * mod.cats.length)];
+      var status = statusPool[Math.floor(rng() * statusPool.length)];
+      var day = 10 + Math.floor(rng() * 8);
+      var hh = Math.floor(rng() * 24);
+      var mm = Math.floor(rng() * 60);
+      rows.push({
+        id: mod.prefix + '-' + pad(i + 1, 4),
+        name: noun + ' ' + (i + 1),
+        cat: cat,
+        qty: Math.floor(rng() * 900) + 1,
+        status: status,
+        updated: '10-' + pad(day, 2) + ' ' + pad(hh, 2) + ':' + pad(mm, 2)
+      });
+    }
+    return rows;
+  }
+  function rowsFor(moduleId) {
+    if (!DATA[moduleId]) { DATA[moduleId] = buildRows(MODULE_BY_ID[moduleId]); }
+    return DATA[moduleId];
+  }
+
+  // ---------------------------------------------------------------
+  // UI state
+  // ---------------------------------------------------------------
+  var state = {
+    module: 'items',
+    theme: 'dark',
+    page: 1,
+    pageSize: 50,
+    query: '',
+    category: 'all',
+    onlyDisabled: false,
+    selectedId: ''
+  };
+
+  var totalRows = 0;
+  var pageRows = [];
+
+  // DOM refs
+  var tbody = $('#tbody');
+  var vbody = $('#vbody');
+  var emptyBox = $('#empty');
+  var navSearch = $('#nav-search');
+  var settingsPop = $('#settings-popover');
+  var serverPop = $('#server-popover');
+  var settingsBtn = $('#settings-btn');
+  var serverBtn = $('#server-btn');
+
+  // ---------------------------------------------------------------
+  // Theme: every color is a CSS variable, so the swap is a single
+  // attribute change with no transition cost.
+  // ---------------------------------------------------------------
+  function setTheme(next) {
+    state.theme = next;
+    document.documentElement.setAttribute('data-theme', next);
+    var dark = next === 'dark';
+    var iconUse = $('#theme-icon');
+    if (iconUse) { iconUse.setAttribute('href', dark ? '#i-sun' : '#i-moon'); }
+    $('#theme-toggle').setAttribute('data-tip', dark ? '切换到浅色主题' : '切换到深色主题');
+    $all('#theme-seg .seg-btn').forEach(function (btn) {
+      btn.classList.toggle('active', btn.getAttribute('data-theme-set') === next);
+    });
+  }
+
+  function setDynBg(on) {
+    document.body.classList.toggle('dyn-bg', !!on);
+    var toggle = $('#dyn-bg-toggle');
+    if (toggle) { toggle.checked = !!on; }
+  }
+
+  // ---------------------------------------------------------------
+  // Toast
+  // ---------------------------------------------------------------
+  var toastStack = $('#toast-stack');
+  function dismissToast(el) {
+    el.classList.remove('in');
+    el.classList.add('out');
+    window.setTimeout(function () {
+      if (el.parentNode) { el.parentNode.removeChild(el); }
+    }, 240);
+  }
+  function toast(message, kind) {
+    var el = document.createElement('div');
+    el.className = 'toast' + (kind ? ' toast-' + kind : '');
+    var icon = kind === 'danger' ? 'i-x' : (kind === 'warn' ? 'i-zap' : 'i-check');
+    el.innerHTML = '<svg class="icon icon-14" aria-hidden="true"><use href="#' + icon + '"></use></svg>' +
+      '<span class="toast-msg"></span>' +
+      '<button class="toast-x" type="button" aria-label="关闭"><svg class="icon icon-12" aria-hidden="true"><use href="#i-x"></use></svg></button>';
+    el.querySelector('.toast-msg').textContent = message;
+    toastStack.appendChild(el);
+    window.requestAnimationFrame(function () { el.classList.add('in'); });
+    var timer = window.setTimeout(function () { dismissToast(el); }, 2600);
+    el.querySelector('.toast-x').addEventListener('click', function () {
+      window.clearTimeout(timer);
+      dismissToast(el);
+    });
+  }
+
+  // ---------------------------------------------------------------
+  // Filtering, pagination, virtualization
+  // ---------------------------------------------------------------
+  function getFilteredRows() {
+    var rows = rowsFor(state.module);
+    var q = state.query.trim().toLowerCase();
+    var category = state.category;
+    var onlyDisabled = state.onlyDisabled;
+    if (!q && category === 'all' && !onlyDisabled) { return rows; }
+    var out = [];
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      if (q && r.name.toLowerCase().indexOf(q) < 0 && r.id.toLowerCase().indexOf(q) < 0) { continue; }
+      if (category !== 'all' && r.cat !== category) { continue; }
+      if (onlyDisabled && r.status.k !== 'danger') { continue; }
+      out.push(r);
+    }
+    return out;
+  }
+
+  function rowHtml(row, index) {
+    var mod = MODULE_BY_ID[state.module];
+    var selected = row.id === state.selectedId ? ' selected' : '';
+    var statusClass = 'badge badge-' + row.status.k;
+    return '<div class="vrow' + selected + '" data-index="' + index + '" style="transform:translateY(' + (index * ROW_H) + 'px)">' +
+      '<div class="cell cell-name">' +
+        '<span class="row-ico"><svg class="icon icon-12" aria-hidden="true"><use href="#i-' + mod.icon + '"></use></svg></span>' +
+        '<span class="row-name">' + row.name + '</span>' +
+        '<span class="row-id mono">' + row.id + '</span>' +
+      '</div>' +
+      '<div class="cell cell-cat">' + row.cat + '</div>' +
+      '<div class="cell cell-qty mono">' + row.qty + '</div>' +
+      '<div class="cell cell-status"><span class="' + statusClass + '">' + row.status.t + '</span></div>' +
+      '<div class="cell cell-time mono">' + row.updated + '</div>' +
+      '<div class="cell cell-actions">' +
+        '<button class="icon-btn icon-btn-xs" type="button" data-act="edit" aria-label="编辑"><svg class="icon icon-13" aria-hidden="true"><use href="#i-pencil"></use></svg></button>' +
+        '<button class="icon-btn icon-btn-xs" type="button" data-act="more" aria-label="更多"><svg class="icon icon-13" aria-hidden="true"><use href="#i-more-horizontal"></use></svg></button>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function updateRenderCount(rendered) {
+    $('#render-count').textContent = '渲染 ' + rendered + ' / ' + totalRows;
+  }
+
+  function renderVirtual() {
+    if (!pageRows.length) {
+      vbody.innerHTML = '';
+      updateRenderCount(0);
+      return;
+    }
+    var scrollTop = tbody.scrollTop;
+    var viewport = tbody.clientHeight || 240;
+    var first = Math.max(0, Math.floor(scrollTop / ROW_H) - 2);
+    var last = Math.min(pageRows.length - 1, Math.ceil((scrollTop + viewport) / ROW_H) + 2);
+    var html = '';
+    for (var i = first; i <= last; i++) { html += rowHtml(pageRows[i], i); }
+    vbody.innerHTML = html;
+    updateRenderCount(last - first + 1);
+  }
+
+  function renderMeta(pages) {
+    $('#page-sub').textContent = '筛选 ' + totalRows + ' / 1000 条 - 仅渲染可视行';
+    $('#foot-count').textContent = '共 ' + totalRows + ' 条 - 第 ' + state.page + ' / ' + pages + ' 页';
+    $('#page-now').textContent = state.page + ' / ' + pages;
+    $('#prev-page').disabled = state.page <= 1;
+    $('#next-page').disabled = state.page >= pages;
+    emptyBox.hidden = totalRows > 0;
+  }
+
+  function renderTable() {
+    var rows = getFilteredRows();
+    totalRows = rows.length;
+    var pages = Math.max(1, Math.ceil(totalRows / state.pageSize));
+    if (state.page > pages) { state.page = pages; }
+    var start = (state.page - 1) * state.pageSize;
+    pageRows = rows.slice(start, start + state.pageSize);
+    vbody.style.height = (pageRows.length * ROW_H) + 'px';
+    tbody.scrollTop = 0;
+    renderVirtual();
+    renderMeta(pages);
+  }
+
+  function renderFilters() {
+    var mod = MODULE_BY_ID[state.module];
+    var html = '<option value="all">全部分类</option>';
+    for (var i = 0; i < mod.cats.length; i++) {
+      html += '<option value="' + mod.cats[i] + '">' + mod.cats[i] + '</option>';
+    }
+    var select = $('#filter-cat');
+    select.innerHTML = html;
+    select.value = state.category;
+  }
+
+  function setModule(moduleId) {
+    var mod = MODULE_BY_ID[moduleId];
+    if (!mod) { return; }
+    state.module = moduleId;
+    state.page = 1;
+    state.query = '';
+    state.category = 'all';
+    state.onlyDisabled = false;
+    state.selectedId = '';
+    $('#page-title').textContent = mod.title;
+    $('#crumb-current').textContent = mod.title;
+    $('#table-search').value = '';
+    $('#only-disabled').checked = false;
+    renderFilters();
+    $all('.nav-item').forEach(function (el) {
+      el.classList.toggle('active', el.getAttribute('data-module') === moduleId);
+    });
+    renderTable();
+  }
+
+  function goPage(next) {
+    var pages = Math.max(1, Math.ceil(totalRows / state.pageSize));
+    var target = clamp(next, 1, pages);
+    if (target === state.page) { return; }
+    state.page = target;
+    renderTable();
+  }
+
+  // ---------------------------------------------------------------
+  // Popovers
+  // ---------------------------------------------------------------
+  function closePops() {
+    settingsPop.classList.remove('show');
+    serverPop.classList.remove('show');
+  }
+  function togglePop(pop) {
+    var show = !pop.classList.contains('show');
+    closePops();
+    if (show) { pop.classList.add('show'); }
+  }
+
+  // ---------------------------------------------------------------
+  // Wire up: sidebar
+  // ---------------------------------------------------------------
+  $all('.nav-item').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var sweep = $('.sweep', el);
+      el.classList.remove('sweeping');
+      if (sweep) {
+        void el.offsetWidth;
+        el.classList.add('sweeping');
+      }
+      setModule(el.getAttribute('data-module'));
+    });
+    el.addEventListener('animationend', function (ev) {
+      if (ev.animationName === 'sweep') { el.classList.remove('sweeping'); }
+    });
+  });
+
+  navSearch.addEventListener('input', function () {
+    var q = this.value.trim().toLowerCase();
+    var any = false;
+    $all('.nav-item').forEach(function (el) {
+      var name = (el.getAttribute('data-name') || '').toLowerCase();
+      var match = !q || name.indexOf(q) >= 0;
+      el.style.display = match ? '' : 'none';
+      if (match) { any = true; }
+    });
+    $('#nav-empty').hidden = any;
+  });
+
+  // ---------------------------------------------------------------
+  // Wire up: table controls
+  // ---------------------------------------------------------------
+  $('#table-search').addEventListener('input', function () {
+    state.query = this.value;
+    state.page = 1;
+    renderTable();
+  });
+  $('#filter-cat').addEventListener('change', function () {
+    state.category = this.value;
+    state.page = 1;
+    renderTable();
+  });
+  $('#only-disabled').addEventListener('change', function () {
+    state.onlyDisabled = this.checked;
+    state.page = 1;
+    renderTable();
+  });
+  $('#page-size').addEventListener('change', function () {
+    state.pageSize = parseInt(this.value, 10) || 50;
+    state.page = 1;
+    renderTable();
+  });
+  $('#prev-page').addEventListener('click', function () { goPage(state.page - 1); });
+  $('#next-page').addEventListener('click', function () { goPage(state.page + 1); });
+  $('#btn-clear-filter').addEventListener('click', function () {
+    state.query = '';
+    state.category = 'all';
+    state.onlyDisabled = false;
+    state.page = 1;
+    $('#table-search').value = '';
+    $('#filter-cat').value = 'all';
+    $('#only-disabled').checked = false;
+    renderTable();
+    $('#table-search').focus();
+  });
+
+  // Row clicks and row action buttons (delegated; rows are re-rendered on scroll).
+  vbody.addEventListener('click', function (ev) {
+    var actionBtn = ev.target.closest('[data-act]');
+    if (actionBtn) {
+      var act = actionBtn.getAttribute('data-act');
+      var row = actionBtn.closest('.vrow');
+      var idx = row ? parseInt(row.getAttribute('data-index'), 10) : -1;
+      var item = idx >= 0 ? pageRows[idx] : null;
+      if (item) {
+        toast(act === 'edit' ? '编辑 ' + item.id + '（mock）' : '更多操作 ' + item.id + '（mock）', 'ok');
+      }
+      return;
+    }
+    var rowEl = ev.target.closest('.vrow');
+    if (!rowEl) { return; }
+    var index = parseInt(rowEl.getAttribute('data-index'), 10);
+    var record = pageRows[index];
+    if (!record) { return; }
+    state.selectedId = state.selectedId === record.id ? '' : record.id;
+    renderVirtual();
+  });
+
+  tbody.addEventListener('scroll', function () {
+    if (tbody.__ticking) { return; }
+    tbody.__ticking = true;
+    window.requestAnimationFrame(function () {
+      tbody.__ticking = false;
+      renderVirtual();
+    });
+  }, { passive: true });
+
+  if (window.ResizeObserver) {
+    var ro = new ResizeObserver(function () { renderVirtual(); });
+    ro.observe(tbody);
+  }
+
+  // ---------------------------------------------------------------
+  // Wire up: actions, theme, popovers, settings
+  // ---------------------------------------------------------------
+  $('#btn-primary').addEventListener('click', function () { toast('已创建 1 个道具（mock）', 'ok'); });
+  $('#btn-refresh').addEventListener('click', function () { toast('数据已刷新（mock）', 'ok'); });
+  $('#btn-danger').addEventListener('click', function () { toast('已批量禁用 3 个道具（mock）', 'danger'); });
+  $('#btn-columns').addEventListener('click', function () { toast('列设置在样例中未实现', 'warn'); });
+
+  $('#theme-toggle').addEventListener('click', function () {
+    setTheme(state.theme === 'dark' ? 'light' : 'dark');
+  });
+  $all('#theme-seg .seg-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () { setTheme(btn.getAttribute('data-theme-set')); });
+  });
+  $('#dyn-bg-toggle').addEventListener('change', function () { setDynBg(this.checked); });
+
+  settingsBtn.addEventListener('click', function (ev) { ev.stopPropagation(); togglePop(settingsPop); });
+  serverBtn.addEventListener('click', function (ev) { ev.stopPropagation(); togglePop(serverPop); });
+  $('#server-close').addEventListener('click', function () { serverPop.classList.remove('show'); });
+  document.addEventListener('click', function (ev) {
+    if (settingsPop.contains(ev.target) || serverPop.contains(ev.target)) { return; }
+    closePops();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') { closePops(); }
+    if (ev.key === '/' && ev.target && ev.target.tagName !== 'INPUT' && ev.target.tagName !== 'TEXTAREA') {
+      ev.preventDefault();
+      navSearch.focus();
+    }
+  });
+
+  // ---------------------------------------------------------------
+  // Clock, status bar FPS, debug HUD
+  // ---------------------------------------------------------------
+  function tickClock() {
+    var d = new Date();
+    var stamp = pad(d.getHours(), 2) + ':' + pad(d.getMinutes(), 2) + ':' + pad(d.getSeconds(), 2);
+    $('#clock').textContent = stamp;
+    $('#sync-time').textContent = '快照 ' + stamp;
+  }
+  window.setInterval(tickClock, 1000);
+  tickClock();
+
+  function updateDebugHud() {
+    if (!DEBUG) { return; }
+    $('#dh-fps').textContent = perf.fps;
+    $('#dh-nodes').textContent = perf.nodes;
+    $('#dh-anim').textContent = document.getAnimations ? document.getAnimations().length : 'n/a';
+    $('#dh-long').textContent = perf.longFrames;
+    $('#dh-dpr').textContent = window.devicePixelRatio;
+    $('#dh-vp').textContent = document.documentElement.clientWidth + 'x' + document.documentElement.clientHeight;
+  }
+  if (DEBUG) {
+    $('#debug-hud').hidden = false;
+    window.setInterval(updateDebugHud, 500);
+    updateDebugHud();
+  }
+
+  // ---------------------------------------------------------------
+  // Init
+  // ---------------------------------------------------------------
+  renderFilters();
+  renderTable();
+  setTheme('dark');
+  setDynBg(false);
+  tickClock();
+
+  window.__ui = {
+    state: state,
+    setTheme: setTheme,
+    setDynBg: setDynBg,
+    closePops: closePops,
+    openServer: function () { closePops(); serverPop.classList.add('show'); },
+    openSettings: function () { closePops(); settingsPop.classList.add('show'); },
+    toast: toast,
+    metrics: function () {
+      return {
+        fps: perf.fps,
+        nodes: perf.nodes,
+        longFrames: perf.longFrames,
+        renderedRows: $all('.vrow').length,
+        pageRows: pageRows.length,
+        totalRows: totalRows,
+        page: state.page,
+        pageSize: state.pageSize,
+        animations: document.getAnimations ? document.getAnimations().length : -1,
+        dpr: window.devicePixelRatio
+      };
+    }
+  };
+
+  window.requestAnimationFrame(function () { window.__uiReady = true; });
+})();
+</script>
+</body>
+</html>

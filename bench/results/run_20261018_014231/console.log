@@ -1,0 +1,134 @@
+Attempting to load Chromium...
+Adding Filesystem Addon 'addons/murder'
+Adding Filesystem Addon 'addons/zz_ui_bench'
+Mounted 0 of 2 workshop addons!
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_pak.vpk]
+DUPLICATE: [E:\steam\steamapps\common\Counter-Strike Source\cstrike\cstrike_schinese.vpk]
+CLocalizedStringTable::AddFile() failed to load file "resource/garrysmod_schinese.txt".
+x86-64: gmod_mcore_test=1
+Unknown command "r_threaded_rendering"
+Unknown command "r_threaded_client_shadow"
+Unknown command "cl_ragdoll_physics_enable"
+Unknown command "cl_disablehtmlmotd"
+Unknown command "ulx_bhop_global_airaccelerate"
+Unknown command "ulx_bhop_airaccelerate"
+Unknown command "ulx_bhop_maxspeed"
+Unknown command "ulx_bhop_accelerate"
+Unknown command "ulx_bhop_friction"
+Unknown command "ulx_bhop_stopspeed"
+Unknown command "ulx_bhop_gravity"
+Unknown command "ulx_bhop_stepsize"
+Addons have changes - remounting
+Mounted 0 of 2 workshop addons!
+
+[ERROR] lua/autorun/debug.lua:8: Couldn't load module library! (应用程序控制策略已阻止此文件。)
+  1. require - [C]:-1
+   2. unknown - lua/autorun/debug.lua:8
+
+Using map cycle file cfg/mapcycle.txt.
+
+My Garry's Mod Server
+Gamemode: [L] Sandbox (sandbox)
+Map: gm_flatgrass
+Players: Singleplayer
+Build: 2026.10.14 (10174)
+Server Number: 1
+76561198866528219
+
+Warning: WorldTwoTextureBlend found on a non-displacement surface (material: gm_construct/flatgrass). This wastes perf for no benefit.
+Clientside Lua startup!
+[GLuaLS] Failed to load client debugger module via require("rdb").
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/water_warp01)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader5)
+Requesting texture value from var "$basetexture" which is not a texture value (material: effects/strider_pinch_dudv)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/frostedglass_01a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/com_shield001a)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/tprings_globe)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/shadertest/shader4)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_lab/tank_glass001)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_combine/stasisshield_sheet)
+Requesting texture value from var "$basetexture" which is not a texture value (material: models/props_c17/fisheyelens)
+JOY_AXIS_X:  mapped to Turn (absolute)
+JOY_AXIS_Y:  mapped to Look (absolute)
+JOY_AXIS_Z:  unmapped
+JOY_AXIS_R:  mapped to Forward (absolute)
+JOY_AXIS_U:  mapped to Side (absolute)
+JOY_AXIS_V:  unmapped
+Advanced Joystick settings initialized
+Redownloading all lightmaps
+[zz_ui_bench] start: map=gm_flatgrass 2560x1600 mode=full
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (fps_max)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:402
+
+
+[zz_ui_bench] RunConsoleCommand: Command is blocked! (developer)
+  1. unknown - addons/zz_ui_bench/lua/autorun/client/zz_ui_bench.lua:403
+
+[zz_ui_bench] start baseline_start page=nil
+[zz_ui_bench] sampling baseline_start
+[zz_ui_bench] case baseline_start       ok=true frames=600 mean=8.288ms p95=10.679ms fps=120.7
+[zz_ui_bench] start blank page=blank
+[zz_ui_bench] sampling blank
+[zz_ui_bench] case blank                ok=true frames=600 mean=8.346ms p95=10.507ms fps=119.8
+[zz_ui_bench] start static_small page=static_small
+[zz_ui_bench] sampling static_small
+[zz_ui_bench] case static_small         ok=true frames=600 mean=9.051ms p95=12.209ms fps=110.5
+[zz_ui_bench] start static_2000 page=static_2000
+[zz_ui_bench] sampling static_2000
+[zz_ui_bench] case static_2000          ok=true frames=600 mean=8.555ms p95=11.205ms fps=116.9
+[zz_ui_bench] start static_5000 page=static_5000
+[zz_ui_bench] sampling static_5000
+[zz_ui_bench] case static_5000          ok=true frames=600 mean=8.510ms p95=11.179ms fps=117.5
+[zz_ui_bench] start static_10000 page=static_10000
+[zz_ui_bench] sampling static_10000
+[zz_ui_bench] case static_10000         ok=true frames=600 mean=8.364ms p95=10.970ms fps=119.6
+[zz_ui_bench] start anim_transform page=anim_transform
+[zz_ui_bench] sampling anim_transform
+[zz_ui_bench] case anim_transform       ok=true frames=600 mean=9.316ms p95=14.293ms fps=107.3
+[zz_ui_bench] start anim_opacity page=anim_opacity
+[zz_ui_bench] sampling anim_opacity
+[zz_ui_bench] case anim_opacity         ok=true frames=600 mean=9.158ms p95=13.869ms fps=109.2
+[zz_ui_bench] start backdrop_small page=backdrop_small
+[zz_ui_bench] sampling backdrop_small
+[zz_ui_bench] case backdrop_small       ok=true frames=600 mean=9.402ms p95=16.353ms fps=106.4
+[zz_ui_bench] start backdrop_static page=backdrop_static
+[zz_ui_bench] sampling backdrop_static
+[zz_ui_bench] case backdrop_static      ok=true frames=600 mean=8.360ms p95=10.312ms fps=119.6
+[zz_ui_bench] start backdrop_anim_noglass page=backdrop_anim_noglass
+[zz_ui_bench] sampling backdrop_anim_noglass
+[zz_ui_bench] case backdrop_anim_noglass ok=true frames=600 mean=8.890ms p95=14.897ms fps=112.5
+[zz_ui_bench] start backdrop_static_noglass page=backdrop_static_noglass
+[zz_ui_bench] sampling backdrop_static_noglass
+[zz_ui_bench] case backdrop_static_noglass ok=true frames=600 mean=8.409ms p95=10.978ms fps=118.9
+[zz_ui_bench] start backdrop_full page=backdrop_full
+[zz_ui_bench] sampling backdrop_full
+[zz_ui_bench] case backdrop_full        ok=true frames=600 mean=8.936ms p95=15.059ms fps=111.9
+[zz_ui_bench] start backdrop_full_noglass page=backdrop_full_noglass
+[zz_ui_bench] sampling backdrop_full_noglass
+[zz_ui_bench] case backdrop_full_noglass ok=true frames=600 mean=8.813ms p95=13.690ms fps=113.5
+[zz_ui_bench] start backdrop_full_static_glass page=backdrop_full_static_glass
+[zz_ui_bench] sampling backdrop_full_static_glass
+[zz_ui_bench] case backdrop_full_static_glass ok=true frames=600 mean=8.341ms p95=10.752ms fps=119.9
+[zz_ui_bench] start bg_conic_transform page=bg_conic_transform
+[zz_ui_bench] sampling bg_conic_transform
+[zz_ui_bench] case bg_conic_transform   ok=true frames=600 mean=8.742ms p95=13.605ms fps=114.4
+[zz_ui_bench] start bg_conic_paint page=bg_conic_paint
+[zz_ui_bench] sampling bg_conic_paint
+[zz_ui_bench] case bg_conic_paint       ok=true frames=600 mean=9.040ms p95=13.873ms fps=110.6
+[zz_ui_bench] start filter_blur_anim page=filter_blur_anim
+[zz_ui_bench] sampling filter_blur_anim
+[zz_ui_bench] case filter_blur_anim     ok=true frames=600 mean=9.598ms p95=15.160ms fps=104.2
+[zz_ui_bench] start list_full_2000 page=list_full_2000
+[zz_ui_bench] sampling list_full_2000
+[zz_ui_bench] case list_full_2000       ok=true frames=600 mean=8.259ms p95=10.534ms fps=121.1
+[zz_ui_bench] start list_virtual_2000 page=list_virtual_2000
+[zz_ui_bench] sampling list_virtual_2000
+[zz_ui_bench] case list_virtual_2000    ok=true frames=600 mean=9.252ms p95=11.452ms fps=108.1
+[zz_ui_bench] start hidden_anim page=anim_transform
+[zz_ui_bench] panel hidden before sampling
+[zz_ui_bench] sampling hidden_anim
+CClientSteamContext OnSteamServersDisconnected logged on = 0
+CClientSteamContext OnSteamServersConnected logged on = 1
+CClientSteamContext OnSteamServersDisconnected logged on = 0
+CClientSteamContext OnSteamServersConnected logged on = 1

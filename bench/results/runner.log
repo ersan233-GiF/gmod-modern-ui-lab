@@ -1,0 +1,152 @@
+[00:45:27] existing gmod window pid=29592 foreground_pid=29592 idle=2s
+[00:45:27] second-instance mode: keeping the existing session untouched
+[00:45:27] backed up config.cfg
+[00:45:27] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[00:45:27] demo/ui not present yet; showcase will fall back to the test page
+[00:45:27] launching GMod map=gm_flatgrass smoke=True second=True windowed=True
+[00:57:00] backed up config.cfg
+[00:57:00] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[00:57:00] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[00:57:00] launching GMod map=gm_flatgrass smoke=False second=False windowed=False
+[00:57:23] phase=starting case=
+[00:57:25] phase=case_start case=baseline_start
+[00:57:29] phase=case_done case=baseline_start
+[00:57:31] phase=case_start case=blank
+[00:58:07] phase=case_done case=anim_transform
+[00:58:10] phase=case_start case=anim_opacity
+[00:59:21] phase=showcase case=baseline_end
+[00:59:26] capture {"ok":true,"path":"D:\\程序\\harness远程\\gmod-modern-ui-lab\\bench\\results\\run_20261018_005659\\shots\\ingame-showcase.png","width":2560,"height":1600,"mean":15.84,"variance":330.1,"blank":false,"foreground_pid":24740,"gmod_pid":24740}
+[00:59:26] wrote continue.flag
+[01:00:59] gmod exited
+[01:01:02] config.cfg unchanged
+[01:01:02] done
+[01:02:09] backed up config.cfg
+[01:02:09] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:02:09] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:02:09] launching GMod map=gm_flatgrass smoke=False second=False windowed=True
+[01:02:27] phase=case_start case=baseline_start
+[01:02:38] phase=case_done case=static_2000
+[01:02:40] phase=case_start case=static_5000
+[01:02:56] phase=case_done case=backdrop_small
+[01:02:58] phase=case_start case=backdrop_static
+[01:03:07] phase=case_done case=bg_conic_transform
+[01:03:09] phase=case_start case=bg_conic_paint
+[01:03:18] phase=case_done case=list_full_2000
+[01:03:20] phase=case_start case=list_virtual_2000
+[01:03:26] phase=case_done case=baseline_end
+[01:03:29] phase=showcase case=baseline_end
+[01:03:33] capture {"ok":true,"path":"D:\\程序\\harness远程\\gmod-modern-ui-lab\\bench\\results\\run_20261018_010209\\shots\\ingame-showcase.png","width":1280,"height":720,"mean":82.14,"variance":5812,"blank":false,"foreground_pid":26948,"gmod_pid":26948}
+[01:03:33] wrote continue.flag
+[01:04:58] gmod exited
+[01:05:00] config.cfg unchanged
+[01:05:00] done
+[01:05:41] backed up config.cfg
+[01:05:41] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:05:41] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:05:41] launching GMod map=gm_flatgrass smoke=False second=False windowed=False
+[01:05:52] phase=case_start case=baseline_start
+[01:06:10] phase=case_done case=static_10000
+[01:06:12] phase=case_start case=anim_transform
+[01:06:21] phase=case_done case=backdrop_small
+[01:06:23] phase=case_start case=backdrop_static
+[01:07:24] phase=case_done case=filter_blur_anim
+[01:07:26] phase=case_start case=list_full_2000
+[01:07:55] gmod exited
+[01:07:57] config.cfg changed during run; restored the backup
+[01:07:57] done
+[01:08:19] backed up config.cfg
+[01:08:19] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:08:19] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:08:19] launching GMod map=gm_flatgrass smoke=False second=False windowed=False
+[01:08:35] phase=case_start case=baseline_start
+[01:09:41] gmod exited
+[01:09:43] config.cfg changed during run; restored the backup
+[01:09:43] done
+[01:10:03] backed up config.cfg
+[01:10:03] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:10:03] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:10:03] launching GMod map=gm_flatgrass smoke=True second=False windowed=False
+[01:10:15] phase=case_start case=baseline_start
+[01:10:33] phase=case_done case=static_small
+[01:10:35] phase=showcase case=static_small
+[01:10:41] capture {"ok":true,"path":"D:\\程序\\harness远程\\gmod-modern-ui-lab\\bench\\results\\run_20261018_011003\\shots\\ingame-showcase.png","width":2560,"height":1600,"mean":0,"variance":0,"blank":true,"foreground_pid":19748,"gmod_pid":19748,"expected_width":2560,"expected_height":1600,"size_matches_screen":true,"borderless_fullscreen":true}
+[01:10:41] wrote continue.flag
+[01:11:11] game did not quit after continue.flag; stopping it
+[01:11:17] gmod exited
+[01:11:19] config.cfg changed during run; restored the backup
+[01:11:19] done
+[01:11:50] backed up config.cfg
+[01:11:50] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:11:50] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:11:51] launching GMod map=gm_flatgrass smoke=True second=False windowed=False
+[01:11:59] phase=starting case=
+[01:11:59] engine resolution: 1463x914 (expected 2560x1600)
+[01:11:59] ERROR: engine resolution is wrong; aborting this run to avoid collecting stretched frames
+[01:12:01] config.cfg changed during run; restored the backup
+[01:12:01] done
+[01:13:20] backed up config.cfg
+[01:13:20] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:13:20] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:13:20] launching GMod map=gm_flatgrass smoke=True second=False windowed=False
+[01:13:31] phase=starting case=
+[01:13:31] engine resolution: 2560x1600 (expected 2560x1600)
+[01:13:33] phase=case_start case=baseline_start
+[01:13:38] phase=case_done case=baseline_start
+[01:13:40] phase=case_start case=blank
+[01:13:54] phase=showcase case=static_small
+[01:13:59] capture {"ok":true,"path":"D:\\程序\\harness远程\\gmod-modern-ui-lab\\bench\\results\\run_20261018_011320\\shots\\ingame-showcase.png","width":2560,"height":1600,"mean":151.67,"variance":3923.7,"blank":false,"foreground_pid":9744,"gmod_pid":9744,"expected_width":2560,"expected_height":1600,"size_matches_screen":true,"borderless_fullscreen":true}
+[01:13:59] wrote continue.flag
+[01:14:30] game did not quit after continue.flag; stopping it
+[01:14:36] gmod exited
+[01:14:38] config.cfg changed during run; restored the backup
+[01:14:38] done
+[01:15:27] backed up config.cfg
+[01:15:27] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:15:27] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:15:27] launching GMod map=gm_flatgrass smoke=False second=False windowed=False
+[01:15:38] phase=case_start case=baseline_start
+[01:15:38] engine resolution: 2560x1600 (expected 2560x1600)
+[01:16:13] phase=case_done case=static_5000
+[01:16:15] phase=case_start case=static_10000
+[01:16:29] phase=case_done case=anim_transform
+[01:16:31] phase=case_start case=anim_opacity
+[01:17:54] phase=case_done case=baseline_end
+[01:17:56] phase=showcase case=baseline_end
+[01:18:01] capture {"ok":true,"path":"D:\\程序\\harness远程\\gmod-modern-ui-lab\\bench\\results\\run_20261018_011527\\shots\\ingame-showcase.png","width":2560,"height":1600,"mean":151.48,"variance":3943.5,"blank":false,"foreground_pid":29468,"gmod_pid":29468,"expected_width":2560,"expected_height":1600,"size_matches_screen":true,"borderless_fullscreen":true}
+[01:18:01] wrote continue.flag
+[01:18:32] game did not quit after continue.flag; stopping it
+[01:19:30] gmod exited
+[01:19:32] config.cfg changed during run; restored the backup
+[01:19:32] done
+[01:36:36] existing gmod window pid=19376 foreground_pid=19376 idle=9s
+[01:36:36] closing existing gmod session (force=True, idle=9s)
+[01:36:40] backed up config.cfg
+[01:36:40] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:36:40] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:36:42] cleared console.log and chromium.log for this run
+[01:36:42] launching GMod map=gm_flatgrass smoke=False second=False windowed=False
+[01:36:58] phase=case_start case=baseline_start
+[01:36:58] engine resolution: 2560x1600 (expected 2560x1600)
+[01:38:47] phase=case_done case=backdrop_static
+[01:38:50] phase=case_start case=backdrop_anim_noglass
+[01:40:17] phase=case_done case=list_virtual_2000
+[01:40:19] phase=case_start case=hidden_anim
+[01:40:35] phase=showcase case=baseline_end
+[01:40:41] capture {"ok":true,"path":"D:\\绋嬪簭\\harness杩滅▼\\gmod-modern-ui-lab\\bench\\results\\run_20261018_013636\\shots\\ingame-showcase.png","width":2560,"height":1600,"mean":97.68,"variance":2157.1,"blank":false,"foreground_pid":28140,"gmod_pid":28140,"expected_width":2560,"expected_height":1600,"size_matches_screen":true,"borderless_fullscreen":true}
+[01:40:41] wrote continue.flag
+[01:40:49] game did not quit after continue.flag; stopping it
+[01:40:53] stopping lingering gmod child processes
+[01:40:55] config.cfg unchanged
+[01:40:55] done
+[01:42:31] backed up config.cfg
+[01:42:31] deploy addon -> E:\Steam\steamapps\common\GarrysMod\garrysmod\addons\zz_ui_bench
+[01:42:31] deploy demo -> E:\Steam\steamapps\common\GarrysMod\garrysmod\html\zz_bench\demo
+[01:42:33] cleared console.log and chromium.log for this run
+[01:42:33] launching GMod map=gm_flatgrass smoke=False second=False windowed=False
+[01:42:51] phase=case_start case=baseline_start
+[01:42:51] engine resolution: 2560x1600 (expected 2560x1600)
+[01:43:41] phase=case_done case=anim_transform
+[01:43:43] phase=case_start case=anim_opacity
+[01:48:18] gmod exited
+[01:48:20] config.cfg unchanged
+[01:48:20] done

@@ -1,0 +1,17 @@
+{
+	"schema": 1,
+	"started": 1792257119,
+	"cases": [],
+	"js_console": [],
+	"env": {
+		"version": 261014,
+		"singleplayer": true,
+		"scrw": 1463,
+		"fps_max": "0",
+		"gamemode": "sandbox",
+		"os_time": 1792257119,
+		"scrh": 914,
+		"cpu": "?",
+		"map": "gm_flatgrass"
+	}
+}

@@ -1,0 +1,759 @@
+{
+	"schema": 1,
+	"started": 1792256751,
+	"cases": [
+		{
+			"over16": 0,
+			"frames": 600,
+			"reason": "ok",
+			"id": "baseline_start",
+			"fpsSys": 380.93518444976894,
+			"dtSys": {
+				"max": 0.008933900000000605,
+				"p99": 0.004512099999999464,
+				"mean": 0.002625118499999998,
+				"n": 600,
+				"fps": 380.93518444976894,
+				"p95": 0.003881200000000362,
+				"min": 0.0012512999999998442,
+				"p50": 0.0024870999999997423
+			},
+			"readyMs": -1,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#blank",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 33.331999999999994,
+						"long33": 0,
+						"p95Ms": 33.331999999999994,
+						"meanMs": 24.998999999999995,
+						"n": 2,
+						"fps": 40.00160006400257,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "blank",
+					"nodes": 9,
+					"animations": 0
+				}
+			},
+			"id": "blank",
+			"fpsSys": 321.62541767080813,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.006723000000000923,
+				"p99": 0.0052310999999996,
+				"mean": 0.003109206999999999,
+				"n": 600,
+				"fps": 321.62541767080813,
+				"p95": 0.004570799999999764,
+				"min": 0.0012705999999997886,
+				"p50": 0.0030644999999989153
+			},
+			"readyMs": 2813,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#static_small",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 16.665999999999997,
+						"long33": 0,
+						"p95Ms": 16.665999999999997,
+						"meanMs": 16.665999999999997,
+						"n": 3,
+						"fps": 60.00240009600385,
+						"long16": 0
+					},
+					"w": 960,
+					"h": 540,
+					"case": "static_small",
+					"nodes": 310,
+					"animations": 0
+				}
+			},
+			"id": "static_small",
+			"fpsSys": 351.5337799648127,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.009326699999999022,
+				"p99": 0.004806099999999702,
+				"mean": 0.002844676833333333,
+				"n": 600,
+				"fps": 351.5337799648127,
+				"p95": 0.004118900000001702,
+				"min": 0.001225399999999155,
+				"p50": 0.0027309999999971524
+			},
+			"readyMs": 2600,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#static_2000",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 116.662,
+						"long33": 1,
+						"p95Ms": 116.662,
+						"meanMs": 49.99799999999999,
+						"n": 3,
+						"fps": 20.000800032001283,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "static_2000",
+					"nodes": 2010,
+					"animations": 0
+				}
+			},
+			"id": "static_2000",
+			"fpsSys": 370.7077372945022,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.005278600000000466,
+				"p99": 0.004372700000001117,
+				"mean": 0.0026975428333333323,
+				"n": 600,
+				"fps": 370.7077372945022,
+				"p95": 0.004001999999999839,
+				"min": 0.0011533000000021332,
+				"p50": 0.002638499999999766
+			},
+			"readyMs": 2598,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#static_5000",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 233.324,
+						"long33": 1,
+						"p95Ms": 233.324,
+						"meanMs": 70.8305,
+						"n": 4,
+						"fps": 14.11821178729502,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "static_5000",
+					"nodes": 5010,
+					"animations": 0
+				}
+			},
+			"id": "static_5000",
+			"fpsSys": 357.75881987290654,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.008184999999997444,
+				"p99": 0.0046949000000005014,
+				"mean": 0.0027951791666666636,
+				"n": 600,
+				"fps": 357.75881987290654,
+				"p95": 0.004090199999996713,
+				"min": 0.0013095000000014068,
+				"p50": 0.00272160000000099
+			},
+			"readyMs": 2766,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#static_10000",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 416.65,
+						"long33": 1,
+						"p95Ms": 416.65,
+						"meanMs": 116.662,
+						"n": 4,
+						"fps": 8.571771442286263,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "static_10000",
+					"nodes": 10010,
+					"animations": 0
+				}
+			},
+			"id": "static_10000",
+			"fpsSys": 374.3816385274146,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.010797700000001242,
+				"p99": 0.004375799999998264,
+				"mean": 0.0026710711666666676,
+				"n": 600,
+				"fps": 374.3816385274146,
+				"p95": 0.0039015999999989504,
+				"min": 0.0013764000000016097,
+				"p50": 0.002560100000000176
+			},
+			"readyMs": 2915,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#anim_transform",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 83.33000000000001,
+						"long33": 1,
+						"p95Ms": 83.33000000000001,
+						"meanMs": 49.998000000000005,
+						"n": 2,
+						"fps": 20.00080003200128,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "anim_transform",
+					"nodes": 2051,
+					"animations": 40
+				}
+			},
+			"id": "anim_transform",
+			"fpsSys": 290.41186355695595,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.007598600000001454,
+				"p99": 0.006505700000001724,
+				"mean": 0.003443385499999998,
+				"n": 600,
+				"fps": 290.41186355695595,
+				"p95": 0.005616799999998534,
+				"min": 0.0010556000000008225,
+				"p50": 0.0032134999999975378
+			},
+			"readyMs": 3103,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#anim_opacity",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 133.328,
+						"long33": 1,
+						"p95Ms": 133.328,
+						"meanMs": 55.553333333333335,
+						"n": 3,
+						"fps": 18.00072002880115,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "anim_opacity",
+					"nodes": 2051,
+					"animations": 40
+				}
+			},
+			"id": "anim_opacity",
+			"fpsSys": 275.62075190902965,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.013179999999998415,
+				"p99": 0.007847800000000404,
+				"mean": 0.003628173833333334,
+				"n": 600,
+				"fps": 275.62075190902965,
+				"p95": 0.006207299999999805,
+				"min": 0.0011082000000044445,
+				"p50": 0.003400500000001472
+			},
+			"readyMs": 3250,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#backdrop_small",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 33.331999999999994,
+						"long33": 0,
+						"p95Ms": 33.331999999999994,
+						"meanMs": 20.832499999999996,
+						"n": 4,
+						"fps": 48.00192007680308,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "backdrop_small",
+					"nodes": 35,
+					"animations": 24
+				}
+			},
+			"id": "backdrop_small",
+			"fpsSys": 241.23842156092564,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 0,
+			"dtSys": {
+				"max": 0.015638100000003874,
+				"p99": 0.008083100000000343,
+				"mean": 0.004145276666666658,
+				"n": 600,
+				"fps": 241.23842156092564,
+				"p95": 0.0071358000000003585,
+				"min": 0.0011269999999967695,
+				"p50": 0.003807000000001892
+			},
+			"readyMs": 3506,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#backdrop_static",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 33.331999999999994,
+						"long33": 0,
+						"p95Ms": 33.331999999999994,
+						"meanMs": 20.832500000000003,
+						"n": 4,
+						"fps": 48.00192007680307,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "backdrop_static",
+					"nodes": 35,
+					"animations": 0
+				}
+			},
+			"id": "backdrop_static",
+			"fpsSys": 284.0876673708412,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 1,
+			"dtSys": {
+				"max": 0.016809000000002072,
+				"p99": 0.008912600000002158,
+				"mean": 0.0035200401666666656,
+				"n": 600,
+				"fps": 284.0876673708412,
+				"p95": 0.005404699999999707,
+				"min": 0.001229000000002145,
+				"p50": 0.003269400000000644
+			},
+			"readyMs": 3074,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#backdrop_full",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 33.33200000000001,
+						"long33": 0,
+						"p95Ms": 33.33200000000001,
+						"meanMs": 23.3324,
+						"n": 5,
+						"fps": 42.858857211431314,
+						"long16": 2
+					},
+					"w": 960,
+					"h": 540,
+					"case": "backdrop_full",
+					"nodes": 11,
+					"animations": 1
+				}
+			},
+			"id": "backdrop_full",
+			"fpsSys": 34.47152645020907,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 2,
+			"dtSys": {
+				"max": 15.069921799999996,
+				"p99": 0.007889900000002115,
+				"mean": 0.02900944933333334,
+				"n": 600,
+				"fps": 34.47152645020907,
+				"p95": 0.006793800000004069,
+				"min": 0.0009587999999993713,
+				"p50": 0.003591600000000028
+			},
+			"readyMs": 18833,
+			"ok": true,
+			"over33": 1
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#bg_conic_transform",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 33.331999999999994,
+						"long33": 0,
+						"p95Ms": 33.331999999999994,
+						"meanMs": 22.221333333333337,
+						"n": 3,
+						"fps": 45.00180007200287,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "bg_conic_transform",
+					"nodes": 10,
+					"animations": 1
+				}
+			},
+			"id": "bg_conic_transform",
+			"fpsSys": 95.42243927363691,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 19,
+			"dtSys": {
+				"max": 0.023638599999998178,
+				"p99": 0.01791520000000446,
+				"mean": 0.010479715333333316,
+				"n": 600,
+				"fps": 95.42243927363691,
+				"p95": 0.016223299999992946,
+				"min": 0.0024922000000060507,
+				"p50": 0.011958299999989208
+			},
+			"readyMs": 8308,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#bg_conic_paint",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 16.666000000000025,
+						"long33": 0,
+						"p95Ms": 16.666000000000025,
+						"meanMs": 16.666000000000004,
+						"n": 5,
+						"fps": 60.002400096003825,
+						"long16": 0
+					},
+					"w": 960,
+					"h": 540,
+					"case": "bg_conic_paint",
+					"nodes": 10,
+					"animations": 1
+				}
+			},
+			"id": "bg_conic_paint",
+			"fpsSys": 80.38443480819656,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 49,
+			"dtSys": {
+				"max": 0.05302249999999731,
+				"p99": 0.05030639999999664,
+				"mean": 0.012440219333333336,
+				"n": 600,
+				"fps": 80.38443480819656,
+				"p95": 0.03867200000000537,
+				"min": 0.0028379000000029464,
+				"p50": 0.01123700000000838
+			},
+			"readyMs": 9777,
+			"ok": true,
+			"over33": 31
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#filter_blur_anim",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 16.665999999999997,
+						"long33": 0,
+						"p95Ms": 16.665999999999997,
+						"meanMs": 16.665999999999997,
+						"n": 6,
+						"fps": 60.00240009600385,
+						"long16": 0
+					},
+					"w": 960,
+					"h": 540,
+					"case": "filter_blur_anim",
+					"nodes": 11,
+					"animations": 1
+				}
+			},
+			"id": "filter_blur_anim",
+			"fpsSys": 86.14393968913458,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 42,
+			"dtSys": {
+				"max": 0.019847800000007965,
+				"p99": 0.018321600000007265,
+				"mean": 0.011608477666666677,
+				"n": 600,
+				"fps": 86.14393968913458,
+				"p95": 0.01691530000000796,
+				"min": 0.003749600000006126,
+				"p50": 0.012303400000007514
+			},
+			"readyMs": 9244,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#list_full_2000",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 483.314,
+						"long33": 1,
+						"p95Ms": 483.314,
+						"meanMs": 137.4945,
+						"n": 4,
+						"fps": 7.2730181934550115,
+						"long16": 2
+					},
+					"w": 960,
+					"h": 540,
+					"case": "list_full_2000",
+					"nodes": 8010,
+					"animations": 0
+				}
+			},
+			"id": "list_full_2000",
+			"fpsSys": 110.74085317004987,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 2,
+			"dtSys": {
+				"max": 0.027198600000005513,
+				"p99": 0.014184499999998934,
+				"mean": 0.009030091166666688,
+				"n": 600,
+				"fps": 110.74085317004987,
+				"p95": 0.011765499999995654,
+				"min": 0.00469929999999863,
+				"p50": 0.0088188999999943
+			},
+			"readyMs": 7614,
+			"ok": true,
+			"over33": 0
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#list_virtual_2000",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 66.66399999999999,
+						"long33": 1,
+						"p95Ms": 66.66399999999999,
+						"meanMs": 29.16549999999999,
+						"n": 4,
+						"fps": 34.28708576914506,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "list_virtual_2000",
+					"nodes": 116,
+					"animations": 0
+				}
+			},
+			"id": "list_virtual_2000",
+			"fpsSys": 74.82645313657899,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"over16": 59,
+			"dtSys": {
+				"max": 0.05388080000000173,
+				"p99": 0.05048739999999441,
+				"mean": 0.013364257666666669,
+				"n": 600,
+				"fps": 74.82645313657899,
+				"p95": 0.04994779999999821,
+				"min": 0.0032292000000069265,
+				"p50": 0.009690500000004931
+			},
+			"readyMs": 9799,
+			"ok": true,
+			"over33": 55
+		},
+		{
+			"js": {
+				"ready": {
+					"dpr": 1,
+					"href": "asset://garrysmod/html/zz_bench/index.html#anim_transform",
+					"prefersReducedMotion": false,
+					"raf": {
+						"maxMs": 83.32999999999998,
+						"long33": 1,
+						"p95Ms": 83.32999999999998,
+						"meanMs": 26.189428571428575,
+						"n": 7,
+						"fps": 38.183345515638806,
+						"long16": 1
+					},
+					"w": 960,
+					"h": 540,
+					"case": "anim_transform",
+					"nodes": 2051,
+					"animations": 40
+				}
+			},
+			"id": "hidden_anim",
+			"hidden": true,
+			"over16": 44,
+			"frames": 600,
+			"reason": "ok",
+			"panel": {
+				"h": 540,
+				"w": 960
+			},
+			"fpsSys": 80.3829949613394,
+			"dtSys": {
+				"max": 0.052376500000008264,
+				"p99": 0.05063849999999093,
+				"mean": 0.012440442166666656,
+				"n": 600,
+				"fps": 80.3829949613394,
+				"p95": 0.04947349999999062,
+				"min": 0.005027800000007687,
+				"p50": 0.009703000000001794
+			},
+			"readyMs": 10565,
+			"ok": true,
+			"over33": 39
+		}
+	],
+	"js_console": [],
+	"env": {
+		"version": 261014,
+		"singleplayer": true,
+		"scrw": 1280,
+		"fps_max": "0",
+		"gamemode": "sandbox",
+		"os_time": 1792256751,
+		"scrh": 720,
+		"cpu": "?",
+		"map": "gm_flatgrass"
+	}
+}
